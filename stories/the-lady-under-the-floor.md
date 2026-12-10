@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1418.32
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-under-the-floor.mp3?v=e37c5e11
+audioBytes: 24367063
 ---
 
 ## Part One. The Llama in Assembly

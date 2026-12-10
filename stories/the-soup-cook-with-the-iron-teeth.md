@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. Frost on the Window"
     start: 1442.14
 audioUrl: https://audio.kinly.download/legend-lane/the-soup-cook-with-the-iron-teeth.mp3?v=cdda38a4
+audioBytes: 25131092
 ---
 
 ## Part One. The House with Chicken Legs

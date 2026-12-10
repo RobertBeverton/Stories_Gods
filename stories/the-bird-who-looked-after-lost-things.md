@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Ending, with a Hook"
     start: 1625.2
 audioUrl: https://audio.kinly.download/legend-lane/the-bird-who-looked-after-lost-things.mp3?v=3090748e
+audioBytes: 27719514
 ---
 
 ## Part One. The Feather in the Playground

@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Peels"
     start: 2153.14
 audioUrl: https://audio.kinly.download/legend-lane/the-play-director-who-was-pan.mp3?v=a26dcaac
+audioBytes: 36380046
 ---
 
 ## Part One. The Man Who Ate the Scenery

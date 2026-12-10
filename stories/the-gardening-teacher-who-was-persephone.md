@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Wrong Way Round"
     start: 2204.48
 audioUrl: https://audio.kinly.download/legend-lane/the-gardening-teacher-who-was-persephone.mp3?v=97331ffc
+audioBytes: 36774181
 ---
 
 ## Part One. The Car Park Was Growing

@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Straight Line"
     start: 2129.26
 audioUrl: https://audio.kinly.download/legend-lane/the-music-teacher-who-was-shiva.mp3?v=de084a4c
+audioBytes: 35650289
 ---
 
 ## Part One. The Little Drum

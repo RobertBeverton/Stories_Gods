@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Lucky Friday"
     start: 1872.01
 audioUrl: https://audio.kinly.download/legend-lane/the-librarian-who-was-anubis.mp3?v=b7def68a
+audioBytes: 32071723
 ---
 
 ## Part One. The Line Goes Home

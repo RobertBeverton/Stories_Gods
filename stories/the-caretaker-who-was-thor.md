@@ -51,6 +51,7 @@ parts:
   - title: "Part Nineteen. The Drum"
     start: 1896.61
 audioUrl: https://audio.kinly.download/legend-lane/the-caretaker-who-was-thor.mp3?v=b3123d65
+audioBytes: 31910808
 ---
 
 ## Part One. The Boom

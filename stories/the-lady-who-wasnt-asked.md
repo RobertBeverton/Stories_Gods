@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1557.12
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-who-wasnt-asked.mp3?v=90f7923a
+audioBytes: 26835112
 ---
 
 ## Part One. The Golden Pond

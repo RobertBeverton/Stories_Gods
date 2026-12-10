@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. A Crunch in the Hall"
     start: 2027.53
 audioUrl: https://audio.kinly.download/legend-lane/the-workshop-teacher-who-was-hephaestus.mp3?v=67c0d87d
+audioBytes: 33600199
 ---
 
 ## Part One. The Man With the Wobble

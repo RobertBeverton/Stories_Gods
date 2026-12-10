@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Ending, with a Hook"
     start: 1430.07
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-who-hid-the-sun.mp3?v=0f9f79e7
+audioBytes: 24502481
 ---
 
 ## Part One. A Very Pale Morning

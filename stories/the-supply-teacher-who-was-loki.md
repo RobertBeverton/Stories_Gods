@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. Good Luck"
     start: 2132
 audioUrl: https://audio.kinly.download/legend-lane/the-supply-teacher-who-was-loki.mp3?v=f307317b
+audioBytes: 36913779
 ---
 
 ## Part One. Good Luck

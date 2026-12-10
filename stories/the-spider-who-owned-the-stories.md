@@ -43,6 +43,7 @@ parts:
   - title: "Part Fifteen. The Ending, with a Hook"
     start: 1379.13
 audioUrl: https://audio.kinly.download/legend-lane/the-spider-who-owned-the-stories.mp3?v=98c4266d
+audioBytes: 23705433
 ---
 
 ## Part One. Reading Buddies

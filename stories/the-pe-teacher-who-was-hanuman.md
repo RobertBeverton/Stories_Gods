@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. Everybody"
     start: 2195.28
 audioUrl: https://audio.kinly.download/legend-lane/the-pe-teacher-who-was-hanuman.mp3?v=098082c1
+audioBytes: 37264028
 ---
 
 ## Part One. The Banana Thief

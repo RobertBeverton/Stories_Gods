@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Staff Room Door"
     start: 1586.89
 audioUrl: https://audio.kinly.download/legend-lane/the-singer-who-sailed-the-pond.mp3?v=454b01f6
+audioBytes: 27029881
 ---
 
 ## Part One. The Man Who Sang to the Snow

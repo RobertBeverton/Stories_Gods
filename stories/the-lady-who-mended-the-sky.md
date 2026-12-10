@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1548.62
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-who-mended-the-sky.mp3?v=ebdc7846
+audioBytes: 26387896
 ---
 
 ## Part One. The Crack

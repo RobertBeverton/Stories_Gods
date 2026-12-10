@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Ending (With a Shell)"
     start: 2058.36
 audioUrl: https://audio.kinly.download/legend-lane/the-art-teacher-who-was-pandora.mp3?v=e4a2d4db
+audioBytes: 34739974
 ---
 
 ## Part One. Eleven Hundred Questions

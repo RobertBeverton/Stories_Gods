@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Ending, with a Hook"
     start: 1391.05
 audioUrl: https://audio.kinly.download/legend-lane/the-fisherman-who-slowed-the-sun.mp3?v=eca4fd4c
+audioBytes: 23673669
 ---
 
 ## Part One. Fishing in the Playground

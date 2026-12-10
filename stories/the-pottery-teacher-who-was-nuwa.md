@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Ending (With a Spade)"
     start: 2052.84
 audioUrl: https://audio.kinly.download/legend-lane/the-pottery-teacher-who-was-nuwa.mp3?v=353ed82d
+audioBytes: 34064970
 ---
 
 ## Part One. The Turtle Is Still There

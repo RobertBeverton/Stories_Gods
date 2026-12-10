@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. Something at the Door"
     start: 2030.68
 audioUrl: https://audio.kinly.download/legend-lane/the-teaching-assistant-who-was-felicitas.mp3?v=e33032d5
+audioBytes: 33924117
 ---
 
 ## Part One. The Basket That Did Not Get Lighter

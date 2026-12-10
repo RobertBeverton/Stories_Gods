@@ -55,6 +55,7 @@ parts:
   - title: "Part Twenty-One. The Ending, with a Hook"
     start: 1540.24
 audioUrl: https://audio.kinly.download/legend-lane/the-cook-who-was-quetzalcoatl.mp3?v=b1507987
+audioBytes: 25928558
 ---
 
 ## Part One. Talking to a Puddle

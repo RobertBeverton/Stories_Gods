@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1538
 audioUrl: https://audio.kinly.download/legend-lane/the-frost-who-asked-are-you-warm.mp3?v=7c86c262
+audioBytes: 27154850
 ---
 
 ## Part One. The Man Who Asked Everyone

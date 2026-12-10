@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1551.38
 audioUrl: https://audio.kinly.download/legend-lane/the-cat-who-guarded-the-clock.mp3?v=3caf1266
+audioBytes: 27015670
 ---
 
 ## Part One. The Lady at the Gate

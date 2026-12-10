@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. Welcome, Goodbye"
     start: 1575.97
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-who-kept-the-apples.mp3?v=35876acf
+audioBytes: 26648284
 ---
 
 ## Part One. Apples on the Lane

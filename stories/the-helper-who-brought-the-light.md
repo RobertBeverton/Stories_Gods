@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1435.83
 audioUrl: https://audio.kinly.download/legend-lane/the-helper-who-brought-the-light.mp3?v=9829e2b9
+audioBytes: 24451490
 ---
 
 ## Part One. The Man in the White Coat

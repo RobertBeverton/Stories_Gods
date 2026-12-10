@@ -43,6 +43,7 @@ parts:
   - title: "Part Fifteen. The Ending, with a Hook"
     start: 1486.39
 audioUrl: https://audio.kinly.download/legend-lane/the-fire-lady-and-the-lollipop-lady.mp3?v=851860c2
+audioBytes: 25716236
 ---
 
 ## Part One. Cones in the Playground

@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Ending (With a Feather)"
     start: 1971.32
 audioUrl: https://audio.kinly.download/legend-lane/the-groundsman-who-was-yu-the-great.mp3?v=b43a507c
+audioBytes: 32828646
 ---
 
 ## Part One. A Spade With a Man Attached

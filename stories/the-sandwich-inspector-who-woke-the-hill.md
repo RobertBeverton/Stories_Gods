@@ -43,6 +43,7 @@ parts:
   - title: "Part Fifteen. The Ending, with a Hook"
     start: 1404.48
 audioUrl: https://audio.kinly.download/legend-lane/the-sandwich-inspector-who-woke-the-hill.mp3?v=5e55a05d
+audioBytes: 24216180
 ---
 
 ## Part One. The Lunchbox Mystery

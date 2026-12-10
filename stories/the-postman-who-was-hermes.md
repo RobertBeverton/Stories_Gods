@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Frost"
     start: 2117.34
 audioUrl: https://audio.kinly.download/legend-lane/the-postman-who-was-hermes.mp3?v=b79f4776
+audioBytes: 36328218
 ---
 
 ## Part One. Backwards

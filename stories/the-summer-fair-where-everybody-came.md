@@ -48,6 +48,7 @@ parts:
   - title: "Part Eighteen. The Feather"
     start: 2122.18
 audioUrl: https://audio.kinly.download/legend-lane/the-summer-fair-where-everybody-came.mp3?v=acd2bf60
+audioBytes: 35989253
 ---
 
 ## Part One. The Banner

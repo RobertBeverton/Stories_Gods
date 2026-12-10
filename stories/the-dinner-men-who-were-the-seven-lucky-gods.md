@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Bow"
     start: 2073.67
 audioUrl: https://audio.kinly.download/legend-lane/the-dinner-men-who-were-the-seven-lucky-gods.mp3?v=a7bfe9c5
+audioBytes: 35398677
 ---
 
 ## Part One. The Knock

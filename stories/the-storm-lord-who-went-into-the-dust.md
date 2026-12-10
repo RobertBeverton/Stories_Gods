@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1498.46
 audioUrl: https://audio.kinly.download/legend-lane/the-storm-lord-who-went-into-the-dust.mp3?v=451e5729
+audioBytes: 26532509
 ---
 
 ## Part One. The Van at the Gate

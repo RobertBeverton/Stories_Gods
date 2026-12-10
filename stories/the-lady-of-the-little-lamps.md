@@ -45,6 +45,7 @@ parts:
   - title: "Part Sixteen. The Ending, with a Hook"
     start: 1707.16
 audioUrl: https://audio.kinly.download/legend-lane/the-lady-of-the-little-lamps.mp3?v=a51d9086
+audioBytes: 29879526
 ---
 
 ## Part One. Golden Footprints

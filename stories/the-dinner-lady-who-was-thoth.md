@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. A Pot on the Step"
     start: 2182.57
 audioUrl: https://audio.kinly.download/legend-lane/the-dinner-lady-who-was-thoth.mp3?v=687cfbf2
+audioBytes: 37019105
 ---
 
 ## Part One. Still There

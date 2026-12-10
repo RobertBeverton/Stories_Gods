@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Stalk at the Gate"
     start: 2022.44
 audioUrl: https://audio.kinly.download/legend-lane/the-quiz-mistress-who-was-athena.mp3?v=d2316958
+audioBytes: 33703018
 ---
 
 ## Part One. The Feather

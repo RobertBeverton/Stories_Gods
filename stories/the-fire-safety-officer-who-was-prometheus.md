@@ -49,6 +49,7 @@ parts:
   - title: "Part Eighteen. The Box"
     start: 2083.25
 audioUrl: https://audio.kinly.download/legend-lane/the-fire-safety-officer-who-was-prometheus.mp3?v=83880252
+audioBytes: 35001198
 ---
 
 ## Part One. Mind the Flicker

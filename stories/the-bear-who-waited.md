@@ -47,6 +47,7 @@ parts:
   - title: "Part Seventeen. The Ending, with a Hook"
     start: 1488.07
 audioUrl: https://audio.kinly.download/legend-lane/the-bear-who-waited.mp3?v=8b3587be
+audioBytes: 25333385
 ---
 
 ## Part One. Two Visitors in the Hedge
