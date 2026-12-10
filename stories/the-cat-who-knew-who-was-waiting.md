@@ -10,6 +10,44 @@ characters: ["Willow", "Alex", "Felix", "Maya", "Kenji", "Ollie", "Dot", "Mister
 icon: sun
 publishDate: 2026-11-09
 draft: false
+audioDuration: 2013
+parts:
+  - title: "Part One. Three Words"
+    start: 0
+  - title: "Part Two. Somebody on the Step"
+    start: 125.68
+  - title: "Part Three. A Cow in the Corridor"
+    start: 254.24
+  - title: "Part Four. Alex's Way"
+    start: 352.88
+  - title: "Part Five. Felix's Way"
+    start: 450.44
+  - title: "Part Six. Maya's Notebook"
+    start: 569.6
+  - title: "Part Seven. Colder"
+    start: 705.23
+  - title: "Part Eight. A Present"
+    start: 810.51
+  - title: "Part Nine. Hammock Height"
+    start: 946.43
+  - title: "Part Ten. Too Hard"
+    start: 1022.27
+  - title: "Part Eleven. The Betrayed Look"
+    start: 1125.23
+  - title: "Part Twelve. Her Own Door"
+    start: 1284.06
+  - title: "Part Thirteen. Quiet"
+    start: 1352.46
+  - title: "Part Fourteen. Come In"
+    start: 1489.26
+  - title: "Part Fifteen. Warm Hands"
+    start: 1614.62
+  - title: "Part Sixteen. The Well by the Gate"
+    start: 1815.9
+  - title: "Part Seventeen. A Silver Drop"
+    start: 1913.78
+audioUrl: https://audio.kinly.download/legend-lane/the-cat-who-knew-who-was-waiting.mp3?v=a67e7569
+audioBytes: 32211319
 ---
 
 ## Part One. Three Words
