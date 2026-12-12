@@ -10,6 +10,38 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot", "Elfine
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1648
+parts:
+  - title: "Part One. The Last Week"
+    start: 0
+  - title: "Part Two. Mrs Nuwa Brings a Needle"
+    start: 91.2
+  - title: "Part Three. The Seam"
+    start: 191.68
+  - title: "Part Four. A Chair for Mister Janus"
+    start: 290.24
+  - title: "Part Five. The Cousins"
+    start: 416.32
+  - title: "Part Six. The Little Ones"
+    start: 520.96
+  - title: "Part Seven. Who Are All These Gods?"
+    start: 600.13
+  - title: "Part Eight. The Visitors"
+    start: 701.65
+  - title: "Part Nine. Odin Hangs Up His Hat"
+    start: 789.41
+  - title: "Part Ten. The Wolf and the Hand"
+    start: 968.29
+  - title: "Part Eleven. The Game"
+    start: 1137.73
+  - title: "Part Twelve. An Old Feather"
+    start: 1305.22
+  - title: "Part Thirteen. What Tyr Said"
+    start: 1408.82
+  - title: "Part Fourteen. Locking Up"
+    start: 1518.18
+audioUrl: https://audio.kinly.download/legend-lane/the-last-day-of-term.mp3?v=a4871259
+audioBytes: 26361564
 ---
 
 ## Part One. The Last Week

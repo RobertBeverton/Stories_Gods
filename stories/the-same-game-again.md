@@ -10,6 +10,44 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot", "Mister
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1697
+parts:
+  - title: "Part One. Friday on the Hill"
+    start: 0
+  - title: "Part Two. The Run to Gobbler Hill"
+    start: 94.8
+  - title: "Part Three. Everybody Who Could Come"
+    start: 206.8
+  - title: "Part Four. The Wolf on the Hilltop"
+    start: 308.72
+  - title: "Part Five. The Thin Place"
+    start: 424.32
+  - title: "Part Six. A Bad First Try"
+    start: 522.56
+  - title: "Part Seven. Say It Like a Friend"
+    start: 615.28
+  - title: "Part Eight. What Tyr Said"
+    start: 713.32
+  - title: "Part Nine. The Hand"
+    start: 820.92
+  - title: "Part Ten. No Ribbon"
+    start: 919.12
+  - title: "Part Eleven. Quilla Says It"
+    start: 999.48
+  - title: "Part Twelve. Same Breath"
+    start: 1101.16
+  - title: "Part Thirteen. Dinner Time"
+    start: 1204.76
+  - title: "Part Fourteen. Home"
+    start: 1238.49
+  - title: "Part Fifteen. The Window"
+    start: 1316.33
+  - title: "Part Sixteen. Locking Up Properly"
+    start: 1474.25
+  - title: "Part Seventeen. The Record"
+    start: 1588.33
+audioUrl: https://audio.kinly.download/legend-lane/the-same-game-again.mp3?v=282da284
+audioBytes: 27150253
 ---
 
 ## Part One. Friday on the Hill
