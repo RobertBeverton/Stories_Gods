@@ -10,6 +10,36 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot", "Mister
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1422
+parts:
+  - title: "Part One. The Moon Comes Lower"
+    start: 0
+  - title: "Part Two. Where Is Mister Loki?"
+    start: 86.24
+  - title: "Part Three. Day Two of Different"
+    start: 197.44
+  - title: "Part Four. A Creeping Game"
+    start: 321
+  - title: "Part Five. The Rules of Mister Wolf"
+    start: 442.48
+  - title: "Part Six. What's the Time?"
+    start: 543.36
+  - title: "Part Seven. Don't"
+    start: 636.77
+  - title: "Part Eight. Dinner Time"
+    start: 740.61
+  - title: "Part Nine. What We Saw"
+    start: 814.53
+  - title: "Part Ten. Nobody Has Been Swapped"
+    start: 905.41
+  - title: "Part Eleven. Mister Janus Says It Plainly"
+    start: 998.05
+  - title: "Part Twelve. The Wrong Hill"
+    start: 1155.73
+  - title: "Part Thirteen. Somebody Dropped a Ribbon"
+    start: 1317.69
+audioUrl: https://audio.kinly.download/legend-lane/whats-the-time-mister-wolf.mp3?v=20f24dc5
+audioBytes: 22748307
 ---
 
 ## Part One. The Moon Comes Lower

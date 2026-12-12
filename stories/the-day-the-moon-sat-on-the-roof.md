@@ -10,6 +10,42 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot", "Mister
 icon: andean
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1464
+parts:
+  - title: "Part One. The Moon on the Roof"
+    start: 0
+  - title: "Part Two. Silver Puddles"
+    start: 68.32
+  - title: "Part Three. Ollie's Lunch"
+    start: 154.96
+  - title: "Part Four. Three More"
+    start: 236.32
+  - title: "Part Five. Maya Counts"
+    start: 326.32
+  - title: "Part Six. Mister Janus Holds the Clock"
+    start: 432.56
+  - title: "Part Seven. Mister Loki Has No Children"
+    start: 536.4
+  - title: "Part Eight. What Missus Ibbs Said"
+    start: 640.91
+  - title: "Part Nine. A Different Day"
+    start: 735.39
+  - title: "Part Ten. Willow at the Puddle"
+    start: 825.31
+  - title: "Part Eleven. The Hill"
+    start: 885.63
+  - title: "Part Twelve. The Man with the Ribbon"
+    start: 991.87
+  - title: "Part Thirteen. The Wave"
+    start: 1066.27
+  - title: "Part Fourteen. Nothing the Same"
+    start: 1139.55
+  - title: "Part Fifteen. The Moon Speaks"
+    start: 1247.82
+  - title: "Part Sixteen. Silver"
+    start: 1367.9
+audioUrl: https://audio.kinly.download/legend-lane/the-day-the-moon-sat-on-the-roof.mp3?v=bf89ba7d
+audioBytes: 23418295
 ---
 
 ## Part One. The Moon on the Roof
