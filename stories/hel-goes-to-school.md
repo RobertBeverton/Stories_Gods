@@ -10,6 +10,36 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot", "Mister
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1428
+parts:
+  - title: "Part One. Hel Goes to School"
+    start: 0
+  - title: "Part Two. The Wolf Who Ate a Coat"
+    start: 146.72
+  - title: "Part Three. Ask Him"
+    start: 261.28
+  - title: "Part Four. A Very Small Wolf"
+    start: 361.2
+  - title: "Part Five. What Maya Found in the Library"
+    start: 456.64
+  - title: "Part Six. The Cat Flap"
+    start: 535.76
+  - title: "Part Seven. What the Twins Wrote"
+    start: 680.03
+  - title: "Part Eight. The Chair"
+    start: 779.31
+  - title: "Part Nine. Practice"
+    start: 878.43
+  - title: "Part Ten. Mister Harris Sits Down"
+    start: 1011.55
+  - title: "Part Eleven. The Moon Says Yes"
+    start: 1104.75
+  - title: "Part Twelve. The Gate Was Open"
+    start: 1217.42
+  - title: "Part Thirteen. What the Twins Read"
+    start: 1323.82
+audioUrl: https://audio.kinly.download/legend-lane/hel-goes-to-school.mp3?v=b65a03d9
+audioBytes: 22852380
 ---
 
 ## Part One. Hel Goes to School

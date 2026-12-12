@@ -10,6 +10,38 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot"]
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1462
+parts:
+  - title: "Part One. No Cat"
+    start: 0
+  - title: "Part Two. Breakfast Arrives"
+    start: 115.12
+  - title: "Part Three. The Long Way to the Thing"
+    start: 207.12
+  - title: "Part Four. The Bite in the Moon"
+    start: 394.8
+  - title: "Part Five. The Ribbon"
+    start: 498.64
+  - title: "Part Six. The Game"
+    start: 583.36
+  - title: "Part Seven. What Tyr Told Them"
+    start: 671.39
+  - title: "Part Eight. Alex Notices"
+    start: 775.95
+  - title: "Part Nine. The Ladle"
+    start: 849.23
+  - title: "Part Ten. Nobody Had"
+    start: 934.03
+  - title: "Part Eleven. Alex and the Lady with the Bow"
+    start: 1016.83
+  - title: "Part Twelve. Until Friday"
+    start: 1139.63
+  - title: "Part Thirteen. What Alex Said to Tyr"
+    start: 1237.03
+  - title: "Part Fourteen. Something in the Collar"
+    start: 1330.47
+audioUrl: https://audio.kinly.download/legend-lane/the-ribbon-and-the-wolf.mp3?v=bd44b7f7
+audioBytes: 23385277
 ---
 
 ## Part One. No Cat
