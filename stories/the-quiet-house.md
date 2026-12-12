@@ -10,6 +10,32 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot"]
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1407
+parts:
+  - title: "Part One. The Slowest Door in the World"
+    start: 0
+  - title: "Part Two. At Last"
+    start: 80.16
+  - title: "Part Three. A Quiet House"
+    start: 191.12
+  - title: "Part Four. The Ones Who Were Resting"
+    start: 388
+  - title: "Part Five. The Old Man's Tune"
+    start: 488.32
+  - title: "Part Six. A Room with Nobody In It"
+    start: 643.16
+  - title: "Part Seven. The Chair for Visitors"
+    start: 784.6
+  - title: "Part Eight. Porridge"
+    start: 961.96
+  - title: "Part Nine. The Hard Part"
+    start: 1100.6
+  - title: "Part Ten. What Felix Asked"
+    start: 1188.52
+  - title: "Part Eleven. The Line of Silver"
+    start: 1271.51
+audioUrl: https://audio.kinly.download/legend-lane/the-quiet-house.mp3?v=7d996700
+audioBytes: 22508398
 ---
 
 ## Part One. The Slowest Door in the World

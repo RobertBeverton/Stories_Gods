@@ -10,6 +10,38 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Kenji", "Ollie", "Dot"]
 icon: norse
 publishDate: 2026-11-12
 draft: false
+audioDuration: 1383
+parts:
+  - title: "Part One. Small Giants"
+    start: 0
+  - title: "Part Two. Thought and Memory"
+    start: 88.4
+  - title: "Part Three. Who They Swapped With"
+    start: 189.68
+  - title: "Part Four. The Feast That Could Not Start"
+    start: 286.56
+  - title: "Part Five. The Man Who Was Not in the Room"
+    start: 396.32
+  - title: "Part Six. Where Ollie Would Have Been"
+    start: 483.4
+  - title: "Part Seven. Bragi's Song"
+    start: 554.08
+  - title: "Part Eight. The Cat in the Doorway"
+    start: 634.19
+  - title: "Part Nine. What Odin Said About Cats"
+    start: 740.67
+  - title: "Part Ten. What Is a School?"
+    start: 825.95
+  - title: "Part Eleven. Why Nobody Can Talk to the School"
+    start: 968.99
+  - title: "Part Twelve. Bright Ideas"
+    start: 1057.87
+  - title: "Part Thirteen. What Tyr Was Minding"
+    start: 1170.91
+  - title: "Part Fourteen. The House at the Bottom"
+    start: 1250.64
+audioUrl: https://audio.kinly.download/legend-lane/the-hill-of-strangers.mp3?v=a2e93982
+audioBytes: 22124712
 ---
 
 ## Part One. Small Giants
