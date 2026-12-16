@@ -17,7 +17,7 @@ Read the outline or draft once for each persona below and note only what that pe
 
 **The parent reading aloud.** Can every sentence be said in one breath? Are there tongue-twisters, confusing name clusters, or runs of dialogue where it is hard to tell who is speaking? Is the length right (about 25 to 30 minutes; up to about 35 if the story earns it)? Could a parent perform it without the audio: is it always clear which twin is acting, and are animal sounds narrated rather than spelled as speech? Does the ending land warmly, even with a hook? Is there anything a six-year-old could copy and get hurt, or a grown-up who is left cruelly dismissed or trapped? Is there any part that would make a tired parent wince?
 
-**A sensitivity reader for the tradition.** Would someone from this culture or faith recognise their god and myth with respect? Are names and terms right? Is anything played for a laugh that should not be? Does anything flatten a living religion into a cartoon? Is the dark part of the myth handled gently, and not removed in a way that changes its meaning?
+**A sensitivity reader for the tradition.** Would someone from this culture or faith recognise their god, creature or tale with respect? In a creature story, is it the folklore's creature, with nothing borrowed from a modern book, film or show? Are names and terms right? Is anything played for a laugh that should not be? Does anything flatten a living religion into a cartoon? Is the dark part of the myth handled gently, and not removed in a way that changes its meaning?
 
 **A five-year-old listener, again: the gap.** Is there a moment where the listener knows something the characters don't (Willow sees the lady, Mister Harris says "Nobody there")? Those were the big laughs in story 39. Is there one, and is it clear?
 
@@ -30,8 +30,8 @@ The user's standing workflow for a draft: persona review, read and assess, fix; 
 ## Adversarial pass
 
 Try to break the story rather than enjoy it. Look for:
-- **Plot holes:** why doesn't the hero just do the obvious thing? Could a staff god (nearly forty of them) solve this in one line? Does the magic follow its own stated rule every time?
-- **Unshown claims:** anything the god or a child says happened ("Willow sat with me this morning") that never did on the page.
+- **Plot holes:** why doesn't the hero just do the obvious thing? Could a staff god (about forty of them) solve this in one line? In a creature story, ask it of every god on the staff, not only the ones who cameo. Does the magic, or the creature's rule, hold every time?
+- **Unshown claims:** anything the god, the creature or a child says happened ("Willow sat with me this morning") that never did on the page.
 - **Canon slips:** small facts from earlier stories about the regulars (Willow permits a hug for exactly two seconds; Mister Harris is afraid of the dark; Mr Thorley must not be startled).
 - **Copy risks:** every physical stunt a six-year-old could repeat at home, however small (walking backwards on mats on the stairs, opening the door to a knock in the dark without a grown-up).
 - **Dangling plants:** small set-ups never used (Willow's three words, a half-written word in Maya's notebook).

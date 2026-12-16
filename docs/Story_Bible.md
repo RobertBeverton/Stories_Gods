@@ -6,6 +6,8 @@ The standing facts for this series. Read this first, then `Story_Archive.md`, th
 
 Alex and Felix Bailey are twin boys, aged 5, in Year 1. Each story, a god or legend from a different world mythology turns up as a new member of school staff. The children work out who they are, and help them. The stories are read aloud, about 4,000 words each.
 
+**From story 48: the creatures series.** The gods series ended at story 47. The stories carry on in the same school with the same cast, and each one brings a mythical creature (a dragon, a selkie, a sphinx, a troll) instead of a new god. The staff gods stay on as established staff and cameo where they fit. The method is in `Story_Guide.md` ("The creatures series").
+
 **A note on the myths.** These stories are based on existing myths and legends, retold for young children with our own spin: a school setting, gentler endings, invented details and jokes. They are not authoritative retellings. Where a story departs from the traditional tale, that is deliberate. For the real stories, look at the traditions themselves, and treat gods from living religions with care.
 
 ## The cast
@@ -31,7 +33,7 @@ If the cast changes, the user will say so. Keep the latest instruction until tol
 - Alex and Felix get equal weight.
 - Reading level Year 2 to 3, school reference Year 1.
 - Affirmations are woven into the narrative. No notes page, no questions for the children afterwards.
-- Each story ends with a hook for the next god, and the twins say "Monday" in unison.
+- Each story ends with a hook for the next god (the next creature, from story 48), and the twins say "Monday" in unison.
 - At least about 4,000 words. A story that deserves the room can run to about 6,000. Length and part count are a rough guide, not a hard rule.
 - Keep sensitive subjects kid-appropriate. Moloch was declined because of child sacrifice. Living religions are portrayed warmly and respectfully.
 - Each story uses a different tradition, myth and moral.
@@ -108,6 +110,14 @@ Decided so far: the Thor and Loki naming (below); Fortuna as Felicitas's sister 
 
 Other staff who appear as cameos in later stories (the Oshun playground committee, for example) include Ms Athene, Mister Heston, Mister Prome, the Postman, Mister Pann, Mister Jackson, Mrs Ibbs and Miss Persey. These are the early staff above, each with a story of their own (stories 1 to 18). Check the story text before reusing them.
 
+## Creature roster (from story 48)
+
+One row per creature, added when its story is filed. Candidates and parked ideas live in `God_Tracker.md`, not here.
+
+| Creature | Name in the story | Where it lives at school | Tradition | Its rule | Story |
+|---|---|---|---|---|---|
+| (none yet) | | | | | |
+
 ## Running threads and established facts
 
 - **The finale arc (stories 40 to 47):** worlds touch only where two things match; a thing swaps and swaps back, a person stays until the same moment returns. Alex and Felix swapped with Hel and Fenris playing What's the Time, Mister Wolf, and swapped back on Friday night when Mama Quilla said "Now" and both sides shouted "DINNER TIME!" on matching hills (Gobbler Hill and the gods' hill). Missus Ibbs's Record for that week reads: "On Friday, at the top of the sky, two children and a cat came home. Two other children went home also. A man said sorry to a wolf. And it was mended." Mister Janus held the clock all week and finally sat down on the "room for one more" bench. The twins' two keys now also open the stitched thin place over Gobbler Hill (Mrs Nuwa sewed it with silver thread; the seam joins the one over the school), by invitation: Hel, Fenris, Tyr and Odin visit for play dates; Odin's coat peg hangs on the school fence. Tyr keeps his end ("I'll keep this end. It is a promise."). Willow crosses by the cat flap in the great front doors, which is an "edge" (half of one thing and half of another). Hel's visitor chair (silver-star cushion) was first sat in by Alex. Dot and Hel share Madam Simurgh's feather. Alex and Felix are now Reading Buddies (badges from Elfine and Marion, who cameo in story 47 only). Fenris ate Harris's clipboard corner, Ollie's sandwich and two coats, the lost-property box and Mister Hanu's second-best whistle. Mister Loki will visit Hel and Fenris the first time he is allowed. "Quiet is not the same as sad" (43). "A promise can be mended" (46, 47). Skadi: "scared looks the same from the outside" (Alex, 44).
@@ -148,4 +158,12 @@ Other staff who appear as cameos in later stories (the Oshun playground committe
 
 ## What is waiting next
 
-The gods series ended with the finale, stories 40 to 47 ("The Thin Place"; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is the folklore creatures (see `God_Tracker.md`).
+The gods series ended with the finale, stories 40 to 47 ("The Thin Place"; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is mythical creatures, set in the school with the gods as cameos (candidates in `God_Tracker.md`, method in `Story_Guide.md`).
+
+Where things stand at the start of it:
+
+- **The calendar.** Story 47 is the last day of the autumn term, so the next story naturally opens in January, with the new little ones arriving. Alex and Felix are Reading Buddies now, and the big ones to those little ones.
+- **No hook to pick up.** Story 47 ends without a sign of the next visitor, so story 48 can open with any creature.
+- **Open threads a creature story could use.** Mister Loki's third child ("the long, shy one in the sea; a boat is needed") is an untold play date. Hel, Fenris, Tyr and Odin can visit through the stitched thin place, by invitation, opened by the twins' keys. The Cat Sìth is parked in the tracker.
+- **The staff.** Every god in the roster above is established staff. Use one or two per story as cameos and check their own story text first.
+- **To decide in story 48.** Why forty gods can't simply fix a creature's problem (suggested: creatures belong to no god, "Not one of ours"), and, if wanted, why creatures have started turning up. Record both here once a story says them.
