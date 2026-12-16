@@ -4,9 +4,9 @@ The standing facts for this series. Read this first, then `Story_Archive.md`, th
 
 ## Premise
 
-Alex and Felix Bailey are twin boys, aged 5, in Year 1. Each story, a god or legend from a different world mythology turns up as a new member of school staff. The children work out who they are, and help them. The stories are read aloud, about 4,000 words each.
+Alex and Felix Bailey are twin boys, aged 5, in Year 1. Each story, a god or legend from a different world mythology turns up as a new member of school staff. The children work out who they are, and help them. The stories are read aloud: about 4,000 to 6,000 words each in the gods series, and about 45 minutes or more in the creatures series.
 
-**From story 48: the creatures series.** The gods series ended at story 47. The stories carry on in the same school with the same cast, and each one brings a mythical creature (a dragon, a selkie, a sphinx, a troll) instead of a new god. The staff gods stay on as established staff and cameo where they fit. The method is in `Story_Guide.md` ("The creatures series").
+**The second series: "The Staff Room Creatures".** The gods series ("The Staff Room Gods") ended at story 47 and stays as it is. The creatures series has its own `series` name, `seriesOrder` from 1 and `creatures` in the tags. It has no bridge story: it carries on in January and must make sense to someone who never heard the gods stories (no recap of the finale; introduce any cameo god in a line). The stories carry on in the same school with the same cast, and each one brings a mythical creature (a dragon, a selkie, a sphinx, a troll) instead of a new god. The staff gods stay on as established staff and cameo where they fit. The method is in `Story_Guide.md` ("The creatures series").
 
 **A note on the myths.** These stories are based on existing myths and legends, retold for young children with our own spin: a school setting, gentler endings, invented details and jokes. They are not authoritative retellings. Where a story departs from the traditional tale, that is deliberate. For the real stories, look at the traditions themselves, and treat gods from living religions with care.
 
@@ -22,6 +22,7 @@ Alex and Felix Bailey are twin boys, aged 5, in Year 1. Each story, a god or leg
 **Tertiary (as needed)**
 - **Dot** (Reception, the youngest, fearless, loves lost property and dancing), **Kenji** (first to ask questions), **Ollie** (always hungry).
 - **Mister Harris**, the head teacher. Flustered, kind, has a clipboard.
+- **The new little ones** (from creatures 1; they started in January, and Alex and Felix are their Reading Buddies): **Zosia**, Polish, worried at first, with a toy rabbit she holds by one ear and talks to (her babcia took her to Kraków; she says "Dzień dobry" and "Dziękuję"), and **Otis**, who has a gap where his front tooth should be and can't stop running, but can stay still when his hands have a job. Their teacher is **Miss Lark**. Fifteen little ones in all. Dot is in the same room and is the old hand.
 - **Missus Tibbs**, the twins' class teacher (stories 1, 11, 14, 15; Mrs Dunn is the dinner lady in story 2). **Nana**, the twins' grandmother (cameo).
 
 **Elfine and Marion** (twin cousins, aged 8, big kids in the class above, so Reading Buddies) appear where they fit from story 2 (Shiva) to story 29 (Father Frost). They return for a cameo in story 47 (they go to a different school from the twins and were asked to join in; they hand over their Reading Buddy badges); the user approved this. The user asked for them in the early stories and for Willow throughout, so story 21's introductions now read as a return. They were retired at the user's request from story 30 (Bast) onwards. Do not include them from story 30 unless asked.
@@ -33,8 +34,8 @@ If the cast changes, the user will say so. Keep the latest instruction until tol
 - Alex and Felix get equal weight.
 - Reading level Year 2 to 3, school reference Year 1.
 - Affirmations are woven into the narrative. No notes page, no questions for the children afterwards.
-- Each story ends with a hook for the next god (the next creature, from story 48), and the twins say "Monday" in unison.
-- At least about 4,000 words. A story that deserves the room can run to about 6,000. Length and part count are a rough guide, not a hard rule.
+- Each story ends with a hook for the next god (the next creature, in the creatures series), and the twins say "Monday" in unison.
+- Creature stories aim for about 45 minutes or more read aloud (about 7,500 words and up at the narrator's 160 to 170 words a minute). That is a floor, not a cap: a story takes the space it needs, so never cut a laugh, a payoff or a quiet moment to hit a number: the twins now enjoy longer, more complex stories (the user, December 2026). The gods stories were about 4,000 to 6,000 words. Part count is a rough guide, not a hard rule.
 - Keep sensitive subjects kid-appropriate. Moloch was declined because of child sacrifice. Living religions are portrayed warmly and respectfully.
 - Each story uses a different tradition, myth and moral.
 
@@ -110,13 +111,13 @@ Decided so far: the Thor and Loki naming (below); Fortuna as Felicitas's sister 
 
 Other staff who appear as cameos in later stories (the Oshun playground committee, for example) include Ms Athene, Mister Heston, Mister Prome, the Postman, Mister Pann, Mister Jackson, Mrs Ibbs and Miss Persey. These are the early staff above, each with a story of their own (stories 1 to 18). Check the story text before reusing them.
 
-## Creature roster (from story 48)
+## Creature roster (The Staff Room Creatures)
 
 One row per creature, added when its story is filed. Candidates and parked ideas live in `God_Tracker.md`, not here.
 
 | Creature | Name in the story | Where it lives at school | Tradition | Its rule | Story |
 |---|---|---|---|---|---|
-| (none yet) | | | | | |
+| Smok Wawelski, the Wawel Dragon | Smok ("It means dragon. I was the only one.") | A cave he dug in the side of Gobbler Hill; home-made badge "SMOK, WET GLOVES" (he dries gloves on a line across the cave mouth). Winters at school, goes back to Kraków for the summers | Polish | "A burny or salty thing makes him thirsty. And a thirsty dragon can't stop." Also: "Hot dragon + too much water = UP." | Creatures 1 |
 
 ## Running threads and established facts
 
@@ -156,14 +157,17 @@ One row per creature, added when its story is filed. Candidates and parked ideas
 - **Story 39 (Brigid):** Willow has her own cat flap in the bottom of the great front doors, made by Mister Janus as a thank-you. A Brigid's cross with a small steady flame hangs over the great doors ("nobody waits on this step for long"). A spring runs into a small stone basin by the green door: Willow drinks only from it now; it never freezes and turns itself on. Missus Mahuika's boiler would not light while Brigid waited outside. Mrs Bast was away that week on a course about mice. Kenji's uncle has a farm. Cows go up stairs but not down; the twins slid the cow down on PE mats. Willow's fourth word is "Monday". Missus Tibbs's nana wove Brigid's crosses every February.
 - **Story 37:** the apples lying along the lane keep their glow but not their magic unless Idun hands them over. Mister Thor and Mister Loki are the same gods as Mr Thorley the caretaker and Mr Locke the supply teacher (stories 1 and 6): this time they came with their real names and the whole family.
 
+- **Creatures 1 (Smok):** pony-sized, the colour of old pennies, wings "like umbrellas that had given up"; shy, formal ("It is nothing", "I find I have had enough"); learned English from a thousand years of visitors. He left Kraków because people walk through his cave all day and clap the fire-breathing statue ("Nobody asks *me*"). His own side of the old tale: he did not burst, he floated over Kraków for three days and rained on the king. He is learning to stop ("a sip and a stop"; Maya's rule now reads "a thirsty dragon is learning to stop"), and the stopping place "was the next one in the queue". Salt still worries him. A salt-free dough sheep from Zosia sits inside his cave door. The pond has nine goldfish (they spent a night in lost-property wellies). Alex can now turn a tap on gently, sometimes; Felix gets the giggles and can't get out (an in-story trait). Mister Harris once talked through playtime and the bell in assembly, and Missus Tibbs brought him a note that said STOP. Mister Yu: "Nobody is born knowing how to stop... Somebody stands next to you, and you practise." Mrs Brigid: a well of hers has never said no to anybody thirsty.
+- **The standing reason the gods can't fix a creature's problem (settled in creatures 1): "Not one of ours."** Mister Yu: "Every one of us looks after something... If a thing's yours, it listens to you. But nobody ever got the dragons. Nobody made them, and nobody minds them. He's his own." A god can talk to a creature, the same as a child can; telling "runs off him, like rain off a duck"; and a god's power does not reach what is inside one ("Water in a pond, I can ask. Water in a dragon is dragon.").
+- **Why creatures turn up (creatures 1):** word has got round among the old things. A sparrow told Smok there was a school "where old things are let in", with a bench that says there is room for one more.
+
 ## What is waiting next
 
 The gods series ended with the finale, stories 40 to 47 ("The Thin Place"; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is mythical creatures, set in the school with the gods as cameos (candidates in `God_Tracker.md`, method in `Story_Guide.md`).
 
-Where things stand at the start of it:
+Where things stand after creatures 1 (The Dragon Who Couldn't Stop):
 
-- **The calendar.** Story 47 is the last day of the autumn term, so the next story naturally opens in January, with the new little ones arriving. Alex and Felix are Reading Buddies now, and the big ones to those little ones.
-- **No hook to pick up.** Story 47 ends without a sign of the next visitor, so story 48 can open with any creature.
-- **Open threads a creature story could use.** Mister Loki's third child ("the long, shy one in the sea; a boat is needed") is an untold play date. Hel, Fenris, Tyr and Odin can visit through the stitched thin place, by invitation, opened by the twins' keys. The Cat Sìth is parked in the tracker.
-- **The staff.** Every god in the roster above is established staff. Use one or two per story as cameos and check their own story text first.
-- **To decide in story 48.** Why forty gods can't simply fix a creature's problem (suggested: creatures belong to no god, "Not one of ours"), and, if wanted, why creatures have started turning up. Record both here once a story says them.
+- **The calendar.** Creatures 1 is the first week of the January term; it ends on the Friday in snow that fell only on the school.
+- **The hook to pick up.** Small bare wet footprints (five round toes) from the gate to Miss Lark's door, none coming back; a ribbon of seaweed on the step; a smell of the seaside; Smok says "Salt" and backs into his cave. Written to point at a selkie (see the tracker); the user may choose otherwise.
+- **Open threads a creature story could use.** Mister Loki's third child ("the long, shy one in the sea; a boat is needed") is kept for later, at the user's request. Hel, Fenris, Tyr and Odin can visit through the stitched thin place, by invitation, opened by the twins' keys. The Cat Sìth is parked in the tracker. Smok is under the hill all winter and can cameo (he dries things, he is wary of salt).
+- **The staff.** Every god in the roster above is established staff. Use one or two per story as cameos, introduce each in a line for new listeners, and check their own story text first.
