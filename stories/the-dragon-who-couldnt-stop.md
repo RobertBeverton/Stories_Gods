@@ -10,6 +10,56 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Zosia", "Otis", "Dot", "Kenji",
 icon: slavic
 publishDate: 2026-12-16
 draft: false
+audioDuration: 3069
+parts:
+  - title: "Part One. The Green Stripe"
+    start: 0
+  - title: "Part Two. The Big Ones"
+    start: 150.56
+  - title: "Part Three. Something Breathing in the Hill"
+    start: 306.28
+  - title: "Part Four. Dzień Dobry"
+    start: 433.92
+  - title: "Part Five. Not One of Ours"
+    start: 602.43
+  - title: "Part Six. Three Ways to Tell It"
+    start: 758.11
+  - title: "Part Seven. Fifteen Sheep"
+    start: 964.03
+  - title: "Part Eight. The Empty Windowsill"
+    start: 1110.19
+  - title: "Part Nine. A Dragon Says Sorry"
+    start: 1218.31
+  - title: "Part Ten. It Is Nothing"
+    start: 1333.27
+  - title: "Part Eleven. Goldfish in Wellies"
+    start: 1426.51
+  - title: "Part Twelve. No Water Anywhere"
+    start: 1527.67
+  - title: "Part Thirteen. What Willow Said"
+    start: 1637.8
+  - title: "Part Fourteen. Willow Wants Her Drink"
+    start: 1773.67
+  - title: "Part Fifteen. A Sip and a Stop"
+    start: 1885.39
+  - title: "Part Sixteen. The Stopping Place"
+    start: 2072.03
+  - title: "Part Seventeen. Up"
+    start: 2179.23
+  - title: "Part Eighteen. Everybody Has One"
+    start: 2295.55
+  - title: "Part Nineteen. A Drip and a Stop"
+    start: 2435.75
+  - title: "Part Twenty. Pardon Me"
+    start: 2604.31
+  - title: "Part Twenty-One. Snow"
+    start: 2720.87
+  - title: "Part Twenty-Two. A Little"
+    start: 2847.35
+  - title: "Part Twenty-Three. Small Wet Footprints"
+    start: 2983.43
+audioUrl: https://audio.kinly.download/legend-lane/the-dragon-who-couldnt-stop.mp3?v=a7f0528f
+audioBytes: 49111081
 ---
 
 ## Part One. The Green Stripe
