@@ -10,7 +10,7 @@ Prepares a finished, filed story for single-voice ElevenLabs narration. The stor
 ## Steps
 
 1. Confirm the story is in `stories/` and has an entry in `docs/Story_Archive.md`.
-2. Read the story for **names and words a voice will get wrong**: gods' names, places, foreign words, "Mrs" and "Ms" (those two are already in the shared list). Add each to `narration/pronunciations.json` as `"Written": "Spoken"` (whole words, case-sensitive). Use simple English-looking respellings with hyphens between syllables (for example `"Pachamama": "Pah-chah-mah-mah"`). Do not change the story file.
+2. Read the story for **names and words a voice will get wrong**: gods' and creatures' names, places, foreign words, "Mrs" and "Ms" (those two are already in the shared list). Add each to `narration/pronunciations.json` as `"Written": "Spoken"` (whole words, case-sensitive). Use simple English-looking respellings with hyphens between syllables (for example `"Pachamama": "Pah-chah-mah-mah"`). Do not change the story file.
 3. Preview the exact text the voice will read:
    ```bash
    cd ../Stories && npm run narrate -- ../Gods-PrimarySchool/stories/<name>.md --dry-run

@@ -2,9 +2,9 @@
 
 ## Next up
 
-**The gods series has ended at story 47** ("The Thin Place", stories 40 to 47; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is the folklore creatures (see "Next series" below), unless the user asks for more gods. If a return story is wanted, the arc leaves play dates open: Hel, Fenris, Tyr and Odin visit through the stitched thin place over Gobbler Hill, opened by the twins' keys.
+**The gods series has ended at story 47** ("The Thin Place", stories 40 to 47; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is mythical creatures, set in the school with the gods as cameos (see "Next series" below), unless the user asks for more gods. If a return story is wanted, the arc leaves play dates open: Hel, Fenris, Tyr and Odin visit through the stitched thin place over Gobbler Hill, opened by the twins' keys.
 
-**The Cat Sìth** was tested for story 39 and set aside: its milk-saucer offering repeats story 35's thank-you lesson, two magical visitors crowded Brigid, and its real lore (stealing a soul before burial) is tied to death. It belongs in the folklore-creatures series. Keep: a big black cat with a white spot on its chest, said to walk on two legs when nobody is watching; a saucer of milk at Samhain blesses a house, and a house without one finds its cows' milk dried up. Drop: the burial lore and the "witch nine times" story (weakly sourced).
+**The Cat Sìth** was tested for story 39 and set aside: its milk-saucer offering repeats story 35's thank-you lesson, two magical visitors crowded Brigid, and its real lore (stealing a soul before burial) is tied to death. It belongs in the creatures series. Keep: a big black cat with a white spot on its chest, said to walk on two legs when nobody is watching; a saucer of milk at Samhain blesses a house, and a house without one finds its cows' milk dried up. Drop: the burial lore and the "witch nine times" story (weakly sourced).
 
 ## Listener reactions
 
@@ -12,6 +12,7 @@ Record here which story the twins loved, which bit they repeat or laugh at, and 
 
 - **Story 38 (Janus):** Alex asks for it every day, sometimes morning and evening, and says it is "very funny" (which bit is not known yet: watch which line he laughs at or repeats). Felix prefers a new story each day and has no favourite yet (November 2026). Likely reasons it worked: the god's problem was the twins' own first-day feeling (sad and glad at once), a school gone visibly strange (doors to everywhere), no villain, Willow's brave act came from a real cat habit, and a small concrete job for the twins (the keys).
 - **Story 39 (Brigid, Willow's story):** read aloud by Dad (no audio credits yet), and it went down really well: both twins laughed quite a few times all the way through. No pantomime shouting ("She's outside!"), which would need a repeated prompt line (see the Guide's "The listener knows more" shape). Likely reasons: their own cat at the centre, real Willow habits they recognise (the mouse, the tap, the lap), the gap between what Willow sees and what the humans do, and a mostly narrated story that is easy to perform aloud.
+- **The finale arc (stories 40 to 47):** well received. The twins listened to all eight chapters, about two and a half hours, in one session (December 2026). Which chapters or lines they liked best is not known yet.
 
 ## Covered so far
 
@@ -101,12 +102,50 @@ Thor has story 1 and also appears as Mister Thor in story 37, so he is already c
 
 - **Phrase and readability check.** A script (a warning, not a CI failure) that flags, across the last ten stories: "at exactly the same time" outside the ritual, "That's when" over four, "looked at each other", "underlined it three times", huge/enormous/massive over about six, and the near-identical ending lead-in. Also a per-story report of word count, average sentence length and reading ease. Baseline for stories 1 to 38: about 4,810 words (3,909 to 5,903), average sentence 8.7 words, Flesch reading ease about 92.
 
-## Next series (after the gods)
+## Next series (after the gods): mythical creatures
 
-Folklore creatures, set outside school: weekends, holidays or after school. British and Polish creatures first. The same engine applies: something strange turns up, the twins work it out, kindness fixes it. Keep Willow and the "we" voice, or adapt them.
+**Direction (from the user, 2026-12-16):** mythical creatures, still set in the primary school, with some of the gods as cameos. This replaces the earlier plan of setting the creatures outside school (weekends, holidays, after school); that idea is still open for a holiday special. The same engine applies: something strange turns up, the twins work it out, kindness fixes it. The cast, Willow, the "we" voice and the "Monday" ritual stay. The method is in `Story_Guide.md` ("The creatures series"); starting facts are in `Story_Bible.md` ("What is waiting next").
 
-Starter list (from memory, check the original tales): Hedley Kow, Brownie, Selkie, Cornish Knockers, Pixies, Y Ddraig Goch, Tom Tit Tot, Jack o' Lantern, Puck, Lambton Worm, Black Shuck, Nessie; Smok Wawelski, Syrenka, Skarbnik, Domowik, Leszy, Pan Twardowski, Lech and the white eagle, Lajkonik.
+**Opener candidate:** Mister Loki's third child, "the long, shy one in the sea" (story 47: "a boat is needed"). It is a sea serpent, it is already promised, and it bridges the gods and the creatures.
 
-Handle with care: Smok Wawelski (killed with a sulphur-stuffed sheep), the Lambton Worm (a curse and a killing), Pan Twardowski (a pact with the devil) and Black Shuck (an omen of death) all need softening, as Thiazi was.
+### Candidates
 
-Use the original folklore only. Do not use the TV show Grimm's creature names, "Wesen" or designs, which belong to the studio.
+All from memory: check the original tales before using any of them.
+
+- **From the user's list:** fairies, unicorns, trolls, hippogriffs, dragons, mermaids, griffins, phoenixes, werewolves, sphinxes. More at https://en.wikipedia.org/wiki/List_of_legendary_creatures_by_type.
+- **British and Irish:** Hedley Kow, Brownie, Selkie, Cornish Knockers, Pixies, Y Ddraig Goch, Tom Tit Tot, Jack o' Lantern, Puck, Lambton Worm, Black Shuck, Nessie, the Cat Sìth (notes under "Next up").
+- **Polish:** Smok Wawelski, Syrenka, Skarbnik, Domowik, Leszy, Pan Twardowski, Lech and the white eagle, Lajkonik.
+
+British and Polish creatures were the first picks in the earlier plan and are still good early choices.
+
+### Covered so far (creatures)
+
+| # | Creature | Tradition | Feeling or lesson | How it arrives | Its rule |
+|---|---|---|---|---|---|
+| (none yet) | | | | | |
+
+### Already used: avoid a near-repeat early on
+
+- **Wolves:** Fenris for the whole finale (41 to 47), and Odin's wolves (42). Hold the werewolf back for a while.
+- **A giant or magic bird:** the Simurgh (32), Hope the golden bird (16), Raven (22), Athena's owl (14). The phoenix, griffin, hippogriff and roc all sit close to these, so give each a different job and feeling.
+- **Cats:** Bast (30), Willow in every story and her own story (39), Baba Yaga's Czarny (27), Freyja's cats (37).
+- **Serpents and scaly things:** Quetzalcoatl the feathered serpent (19), Ao the turtle (17), Brenda the snake (2).
+- **Other animals:** the bear and the tiger (36), the llama (35), the white cow (39).
+- **A made giant:** Talos (10).
+- **The moon:** Mama Quilla (40 to 47), and the dice game with the moon (7).
+- **Tricksters:** six already (see "Covered so far"), so Puck and the pixies need a different angle.
+
+### Handle with care
+
+- Smok Wawelski (killed with a sulphur-stuffed sheep), the Lambton Worm (a curse and a killing), Pan Twardowski (a pact with the devil) and Black Shuck (an omen of death) all need softening, as Thiazi was.
+- Kelpies (they drown riders), banshees (an omen of death), changelings (stolen children) and vampires: choose a gentler episode or another creature.
+- Creatures from living traditions get the same care as gods from living faiths. Leave out the wendigo and skinwalkers; jinn only with great care.
+
+### Originals only
+
+Use the original folklore, never a modern version. Do not use the TV show Grimm's creature names, "Wesen" or designs, which belong to the studio. The hippogriff is from a poem of 1516 (Ariosto) and is free to use, but the bow before approaching one, and house-elves, belong to the Harry Potter books. Some famous creatures are not folklore at all (the Gruffalo was invented by a living author).
+
+### To decide before story 48
+
+- **Same series or a new one in the app.** Stories carry `series: "The Staff Room Gods"` and `seriesOrder`. The Stories app groups stories and builds previous and next links by `series`, and the series name is part of each story's address (`../Stories/scripts/stories-lib.mjs`). So: carry on as story 48 of "The Staff Room Gods" (one long list), or start a new series name at 1 (its own group and its own chain). Either way, never change `series` on stories 1 to 47. The `gods:` field is not read by the app's scripts, so a creature story can keep it, rename it or drop it. Each story still needs a valid `icon` (see `../Stories/scripts/icons.test.mjs`).
+- **Why the gods can't just fix it.** A standing reason, suggested in the Guide ("Not one of ours"), to settle in story 48.

@@ -6,6 +6,8 @@ How to write a story in this series. It is written so that anyone (a parent, a C
 
 A god or legend from a different world mythology turns up as a new member of school staff. The children work out who they are, tell the real myth, and help the god and the school through a problem that echoes the myth. Each story is about 4,000 words (a 25 to 30 minute read-aloud), told by a group of classmates saying "we", and ends on a hook for the next god.
 
+From story 48 the series turns to mythical creatures (dragons, selkies, sphinxes, trolls), still set in the school, with the staff gods as cameos. Everything in this guide still applies unless "The creatures series" below says otherwise. Where a section says "the god", read "the god or creature".
+
 ## The recipe: about 16 to 18 short parts (a rough guide)
 
 Each part is a short chapter of about 200 to 300 words with a plain heading, for example `## Part Three. The Sixteen and the One`. Short chapters keep young listeners with you and give natural stopping points.
@@ -157,6 +159,38 @@ Skip or soften:
 - **Festival stories** can cover living beliefs. Story 26 (Lakshmi at Diwali) is the model. For faiths that do not depict God or the Prophet (many Muslim and Jewish families), make a family, a grandparent, food and light the characters, not God. Ask someone from the community to read the story, or use that faith's own children's materials. Check festival dates before writing, as many move with the moon.
 - **"Many names, many faces" stories** (one figure who answers to different names, or looks different to different children) are a fair way to extend the series. Frame them as "people tell it their own way", never "all gods are the same", and have each introduce a tradition not yet used.
 - **Christianity** is not yet covered. If wanted, it goes in as one tradition among many, told with the same warmth and care as the rest.
+
+## The creatures series (from story 48)
+
+The gods series ended at story 47. The next stories each bring a mythical creature to the same school, with the same cast, and the gods stay on as established staff. The voice, the short parts, twin fairness, the tension rules, plant and pay off, affirmations, feeling first and the "Monday" ritual all stay. Five things change.
+
+- **A kind is not a character.** A god arrives with a name, a temper and a myth. "A unicorn" arrives with a look and nothing else. Prefer a creature with a tale of its own (the Sphinx and her riddle, a selkie and her skin, the phoenix and its fire, Smok Wawelski, Syrenka). For a generic kind (a troll, a pixie), give this one a name, one want and one borrowed folk tale.
+- **Maya's beat is the rules, not the name.** Everyone can see it is a dragon. The mystery is what it wants and what its rules are (a brownie leaves if you pay it; a selkie can't go home without her skin; a sphinx lets nobody past without a riddle). A creature's rule is the "one child-sayable rule" from "Plant and pay off": Maya finds it early, a child says it aloud, and the fix turns on it.
+- **Most creatures are not staff.** Vary how they arrive: a new pupil (Hel worked well in the finale), a class pet (an egg in a classroom incubator), a lodger in the boiler room or beside Mister Yu's channel, something in Mrs Oshun's pond, a visitor at the gate. Give a badge only where it is funny. Part 2 of the recipe becomes "where it turns up and what it does to the school".
+- **The old tale usually ends with the creature killed.** Dragons, worms and trolls are slain in the sources. Kindness beats force here, so let Maya tell the old tale (softened) and let the creature give its own side ("That is not how it went"). This is the "say so when the story invents" rule turned into a running joke. The creature is a taker, never a harmer, like every other problem in the series.
+- **The children look after the creature.** The gods were wise grown-ups whom the children helped. A creature is often wild, small or new, and knows less than the twins do. Alex and Felix are Reading Buddies and the big ones now, so new feelings are on offer: being gentle with something that bites, being in charge of something, not keeping a wild thing, being patient with someone who can't explain. The affirmation can come from a staff god, from the creature if it talks, or from a child. It does not need a sunset speech.
+
+### The gods as cameos
+
+- One or two staff gods per story, chosen because they fit (Mrs Bast for a cat creature, Madam Simurgh for a bird, Mrs Oshun for anything in the pond). Check their own story text before reusing them, and keep the crowd small.
+- "Could a staff god solve this in one line?" (see "Common problems") now matters in every story. A standing reason would save inventing one each time. A suggestion, not yet canon: creatures belong to no god ("Not one of ours"), so the staff can advise but can't command. Settle it in story 48 and record it in the Bible.
+- Creatures can be silly, naughty and wrong in ways that gods from living faiths could not. The staff gods keep their dignity.
+
+### Choosing the creature
+
+Pick the feeling first, as before, and do not repeat any of the last five stories (the finale chapters count). Then three tests:
+
+1. A **memorable look**. Nearly every creature passes.
+2. A **tale with a clear heart, or a rule a child can say**. This is the hard one. If the creature has neither, pick another.
+3. A **place in the school that gives the game away** (the pond, the incubator, the gate, the boiler room, lost property).
+
+Change tradition from the story before, and check the tracker's list of animals and shapes already used (wolves, a giant bird, cats, a feathered serpent, the moon).
+
+Skip or soften:
+
+- Death omens and drowners (the banshee, Black Shuck, the kelpie), stolen children (changelings) and blood (vampires). Choose a gentler creature or a gentler episode, as Thiazi was softened in story 37.
+- Creatures from living traditions get the same care as gods from living faiths. Some are best left out altogether (the wendigo, skinwalkers); jinn only with great care.
+- Use the original folklore, never a modern book's, film's or show's version. The hippogriff comes from a poem of 1516 and is free to use; the bow before you approach one, and house-elves, belong to the Harry Potter books. Check that a creature is folklore at all: some famous ones were invented by a living author (the Gruffalo).
 
 ## Narration
 
