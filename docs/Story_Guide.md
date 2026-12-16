@@ -6,7 +6,7 @@ How to write a story in this series. It is written so that anyone (a parent, a C
 
 A god or legend from a different world mythology turns up as a new member of school staff. The children work out who they are, tell the real myth, and help the god and the school through a problem that echoes the myth. Each story is about 4,000 words (a 25 to 30 minute read-aloud), told by a group of classmates saying "we", and ends on a hook for the next god.
 
-From story 48 the series turns to mythical creatures (dragons, selkies, sphinxes, trolls), still set in the school, with the staff gods as cameos. Everything in this guide still applies unless "The creatures series" below says otherwise. Where a section says "the god", read "the god or creature".
+The second series, "The Staff Room Creatures", turns to mythical creatures (dragons, selkies, sphinxes, trolls), still set in the school, with the staff gods as cameos. Everything in this guide still applies unless "The creatures series" below says otherwise. Where a section says "the god", read "the god or creature".
 
 ## The recipe: about 16 to 18 short parts (a rough guide)
 
@@ -160,10 +160,11 @@ Skip or soften:
 - **"Many names, many faces" stories** (one figure who answers to different names, or looks different to different children) are a fair way to extend the series. Frame them as "people tell it their own way", never "all gods are the same", and have each introduce a tradition not yet used.
 - **Christianity** is not yet covered. If wanted, it goes in as one tradition among many, told with the same warmth and care as the rest.
 
-## The creatures series (from story 48)
+## The creatures series
 
-The gods series ended at story 47. The next stories each bring a mythical creature to the same school, with the same cast, and the gods stay on as established staff. The voice, the short parts, twin fairness, the tension rules, plant and pay off, affirmations, feeling first and the "Monday" ritual all stay. Five things change.
+The gods series ended at story 47. "The Staff Room Creatures" is a new series (`seriesOrder` from 1) that someone new can start with, so do not recap the finale and introduce any cameo god in a line. Its stories each bring a mythical creature to the same school, with the same cast, and the gods stay on as established staff. The voice, the short parts, twin fairness, the tension rules, plant and pay off, affirmations, feeling first and the "Monday" ritual all stay. Six things change.
 
+- **They are longer.** The twins now enjoy longer, more complex stories (the user, December 2026), so aim for about 45 minutes or more read aloud (about 7,500 words and up at the narrator's 160 to 170 words a minute). That is a floor, not a cap: a story takes the space it needs, so never cut a laugh, a payoff or a quiet moment to hit a number, in about 20 to 24 parts. What fills the room is a second problem and the creature's own side of the tale, not more of the same beat. That is an aim, not a cap: "stories should take the space they need to be told well" (the user). Story 1 was cut from 9,250 words towards 45 minutes and most of the cuts were put back at about 8,900, because they were jokes and quiet texture, not repeats. Cut a beat that repeats the one before it; do not cut a laugh, a payoff or a quiet moment to hit a number.
 - **A kind is not a character.** A god arrives with a name, a temper and a myth. "A unicorn" arrives with a look and nothing else. Prefer a creature with a tale of its own (the Sphinx and her riddle, a selkie and her skin, the phoenix and its fire, Smok Wawelski, Syrenka). For a generic kind (a troll, a pixie), give this one a name, one want and one borrowed folk tale.
 - **Maya's beat is the rules, not the name.** Everyone can see it is a dragon. The mystery is what it wants and what its rules are (a brownie leaves if you pay it; a selkie can't go home without her skin; a sphinx lets nobody past without a riddle). A creature's rule is the "one child-sayable rule" from "Plant and pay off": Maya finds it early, a child says it aloud, and the fix turns on it.
 - **Most creatures are not staff.** Vary how they arrive: a new pupil (Hel worked well in the finale), a class pet (an egg in a classroom incubator), a lodger in the boiler room or beside Mister Yu's channel, something in Mrs Oshun's pond, a visitor at the gate. Give a badge only where it is funny. Part 2 of the recipe becomes "where it turns up and what it does to the school".
@@ -173,7 +174,7 @@ The gods series ended at story 47. The next stories each bring a mythical creatu
 ### The gods as cameos
 
 - One or two staff gods per story, chosen because they fit (Mrs Bast for a cat creature, Madam Simurgh for a bird, Mrs Oshun for anything in the pond). Check their own story text before reusing them, and keep the crowd small.
-- "Could a staff god solve this in one line?" (see "Common problems") now matters in every story. A standing reason would save inventing one each time. A suggestion, not yet canon: creatures belong to no god ("Not one of ours"), so the staff can advise but can't command. Settle it in story 48 and record it in the Bible.
+- "Could a staff god solve this in one line?" (see "Common problems") now matters in every story. A standing reason would save inventing one each time. The standing reason, settled in creature story 1 and recorded in the Bible: creatures belong to no god ("Not one of ours"). Nobody made them and nobody minds them, so the staff can talk to one but telling is no use, and a god's power does not reach what is inside one ("Water in a pond, I can ask. Water in a dragon is dragon.").
 - Creatures can be silly, naughty and wrong in ways that gods from living faiths could not. The staff gods keep their dignity.
 
 ### Choosing the creature

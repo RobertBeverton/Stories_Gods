@@ -5,7 +5,7 @@ description: Use on a Staff Room Gods outline or finished draft to check it agai
 
 # Story consistency check
 
-Read `docs/Story_Bible.md` and `docs/Story_Archive.md` fresh (and, for a creature story, from story 48, the Guide's "The creatures series"), then check the outline or draft against every item below. Report a list of **real problems** with the exact passage and a suggested fix, then a short list of **minor notes**. Do not rewrite the story unless asked.
+Read `docs/Story_Bible.md` and `docs/Story_Archive.md` fresh (and, for a creature story, the Guide's "The creatures series"), then check the outline or draft against every item below. Report a list of **real problems** with the exact passage and a suggested fix, then a short list of **minor notes**. Do not rewrite the story unless asked.
 
 ## Standing rules
 - [ ] Cast matches the Bible's current cast rules (Alex, Felix, Willow, Maya; Dot, Kenji, Ollie, Mister Harris and others as tertiary). Elfine and Marion only in stories 2 to 29, where they fit; no character before their first story (Dot first appears in story 9).
@@ -15,10 +15,10 @@ Read `docs/Story_Bible.md` and `docs/Story_Archive.md` fresh (and, for a creatur
 - [ ] Maya works out who the god is and tells a real myth from the tradition (she may muddle it, if the god or someone else sets it straight). In a creature story she works out what the creature wants and what its rule is, and tells the old tale; the creature may give its own side.
 - [ ] A child "we" narrator throughout, with a few "That's when" turns (unless the story uses a point-of-view shape from the Guide; Willow's third-person story is used up).
 - [ ] No twins' parents, even offstage (Nana may cameo).
-- [ ] At least about 4,000 words (about 6,000 is fine for a story that deserves it), in short parts with `## Part N. Title` headings (16 to 18 is a rough guide, not a rule).
+- [ ] The length fits the series: a creature story about 7,500 words or more (about 45 minutes or more read aloud; no cap), a god story about 4,000 to 6,000, in short parts with `## Part N. Title` headings (16 to 18 is a rough guide, not a rule).
 - [ ] Reading level Year 2 to 3: short sentences, short paragraphs, a few big words carried by context.
 - [ ] An affirmation woven in, spoken by the god late in the story (in a creature story: by a staff god, the creature or a child). No notes page, no questions for the children, nothing after "The End."
-- [ ] The story opens on the previous hook (or the user's chosen god or creature; story 47 left no hook, so story 48 may open anywhere) and ends with a new, unnamed hook and the twins saying "Monday" at exactly the same time.
+- [ ] The story opens on the previous hook (or the user's chosen god or creature; the first creature story may open anywhere) and ends with a new, unnamed hook and the twins saying "Monday" at exactly the same time.
 
 ## Continuity
 - [ ] The god's badge follows the format "Title, School Job" and does not clash with a badge already in the roster. A creature needs no badge; if it has one, the same format applies.

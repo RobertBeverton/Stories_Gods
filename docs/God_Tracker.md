@@ -2,6 +2,8 @@
 
 ## Next up
 
+**The creatures series ("The Staff Room Creatures") has begun.** Creature story 1 is Smok Wawelski (`stories/the-dragon-who-couldnt-stop.md`). Its hook: small bare wet footprints in the snow, coming in at the gate and going to the little ones' door with none coming back, a ribbon of seaweed on the step, a smell of the seaside, and unfrozen puddles in every print. It was written to point at the **selkie** (concept offered 2026-12-16: she arrives as the smallest new little one, dripping, with no coat; rule "Without her coat she can't go home"; Dot is keeping a lovely soft coat safe; Madam Simurgh cameos, because a coat someone is holding on to isn't lost; feeling: you can love someone and still let them go home). Research the Orkney tale (the Goodman o' Wastness) properly before outlining, and drop the stolen-skin marriage. The user may choose another creature; the hook also fits anything small and wet from the sea.
+
 **The gods series has ended at story 47** ("The Thin Place", stories 40 to 47; see `Story_Archive.md` and `Finale_Sketch.md`). The next series is mythical creatures, set in the school with the gods as cameos (see "Next series" below), unless the user asks for more gods. If a return story is wanted, the arc leaves play dates open: Hel, Fenris, Tyr and Odin visit through the stitched thin place over Gobbler Hill, opened by the twins' keys.
 
 **The Cat Sìth** was tested for story 39 and set aside: its milk-saucer offering repeats story 35's thank-you lesson, two magical visitors crowded Brigid, and its real lore (stealing a soul before burial) is tied to death. It belongs in the creatures series. Keep: a big black cat with a white spot on its chest, said to walk on two legs when nobody is watching; a saucer of milk at Samhain blesses a house, and a house without one finds its cows' milk dried up. Drop: the burial lore and the "witch nine times" story (weakly sourced).
@@ -106,7 +108,7 @@ Thor has story 1 and also appears as Mister Thor in story 37, so he is already c
 
 **Direction (from the user, 2026-12-16):** mythical creatures, still set in the primary school, with some of the gods as cameos. This replaces the earlier plan of setting the creatures outside school (weekends, holidays, after school); that idea is still open for a holiday special. The same engine applies: something strange turns up, the twins work it out, kindness fixes it. The cast, Willow, the "we" voice and the "Monday" ritual stay. The method is in `Story_Guide.md` ("The creatures series"); starting facts are in `Story_Bible.md` ("What is waiting next").
 
-**Opener candidate:** Mister Loki's third child, "the long, shy one in the sea" (story 47: "a boat is needed"). It is a sea serpent, it is already promised, and it bridges the gods and the creatures.
+**Later, not the opener (from the user, 2026-12-16):** Mister Loki's third child, "the long, shy one in the sea" (story 47: "a boat is needed"). It is a sea serpent and already promised. The series opens with a non-Norse creature.
 
 ### Candidates
 
@@ -114,7 +116,7 @@ All from memory: check the original tales before using any of them.
 
 - **From the user's list:** fairies, unicorns, trolls, hippogriffs, dragons, mermaids, griffins, phoenixes, werewolves, sphinxes. More at https://en.wikipedia.org/wiki/List_of_legendary_creatures_by_type.
 - **British and Irish:** Hedley Kow, Brownie, Selkie, Cornish Knockers, Pixies, Y Ddraig Goch, Tom Tit Tot, Jack o' Lantern, Puck, Lambton Worm, Black Shuck, Nessie, the Cat Sìth (notes under "Next up").
-- **Polish:** Smok Wawelski, Syrenka, Skarbnik, Domowik, Leszy, Pan Twardowski, Lech and the white eagle, Lajkonik.
+- **Polish:** Syrenka, Skarbnik, Domowik, Leszy, Pan Twardowski, Lech and the white eagle, Lajkonik.
 
 British and Polish creatures were the first picks in the earlier plan and are still good early choices.
 
@@ -122,7 +124,7 @@ British and Polish creatures were the first picks in the earlier plan and are st
 
 | # | Creature | Tradition | Feeling or lesson | How it arrives | Its rule |
 |---|---|---|---|---|---|
-| (none yet) | | | | | |
+| 1 | Smok Wawelski, the Wawel Dragon | Polish | Nobody is born knowing how to stop; you learn it with someone beside you ("A sip and a stop") | A melted stripe across the frosty field to a new cave in Gobbler Hill; he walked from Kraków | A burny or salty thing makes him thirsty, and a thirsty dragon can't stop. Hot dragon + too much water = up |
 
 ### Already used: avoid a near-repeat early on
 
@@ -132,12 +134,14 @@ British and Polish creatures were the first picks in the earlier plan and are st
 - **Serpents and scaly things:** Quetzalcoatl the feathered serpent (19), Ao the turtle (17), Brenda the snake (2).
 - **Other animals:** the bear and the tiger (36), the llama (35), the white cow (39).
 - **A made giant:** Talos (10).
+- **A dragon:** Smok Wawelski (creatures 1), who drinks, floats and rains. Y Ddraig Goch, the Lambton Worm and any other dragon need a different job and feeling, and not soon.
+- **A creature that swells or eats too much:** Smok (creatures 1) and the Gobbler (23).
 - **The moon:** Mama Quilla (40 to 47), and the dice game with the moon (7).
 - **Tricksters:** six already (see "Covered so far"), so Puck and the pixies need a different angle.
 
 ### Handle with care
 
-- Smok Wawelski (killed with a sulphur-stuffed sheep), the Lambton Worm (a curse and a killing), Pan Twardowski (a pact with the devil) and Black Shuck (an omen of death) all need softening, as Thiazi was.
+- Smok Wawelski was softened in creatures 1 (he says he did not burst, he floated). The Lambton Worm (a curse and a killing), Pan Twardowski (a pact with the devil) and Black Shuck (an omen of death) all need softening, as Thiazi was.
 - Kelpies (they drown riders), banshees (an omen of death), changelings (stolen children) and vampires: choose a gentler episode or another creature.
 - Creatures from living traditions get the same care as gods from living faiths. Leave out the wendigo and skinwalkers; jinn only with great care.
 
@@ -145,7 +149,13 @@ British and Polish creatures were the first picks in the earlier plan and are st
 
 Use the original folklore, never a modern version. Do not use the TV show Grimm's creature names, "Wesen" or designs, which belong to the studio. The hippogriff is from a poem of 1516 (Ariosto) and is free to use, but the bow before approaching one, and house-elves, belong to the Harry Potter books. Some famous creatures are not folklore at all (the Gruffalo was invented by a living author).
 
-### To decide before story 48
+### Series (decided 2026-12-16)
 
-- **Same series or a new one in the app.** Stories carry `series: "The Staff Room Gods"` and `seriesOrder`. The Stories app groups stories and builds previous and next links by `series`, and the series name is part of each story's address (`../Stories/scripts/stories-lib.mjs`). So: carry on as story 48 of "The Staff Room Gods" (one long list), or start a new series name at 1 (its own group and its own chain). Either way, never change `series` on stories 1 to 47. The `gods:` field is not read by the app's scripts, so a creature story can keep it, rename it or drop it. Each story still needs a valid `icon` (see `../Stories/scripts/icons.test.mjs`).
-- **Why the gods can't just fix it.** A standing reason, suggested in the Guide ("Not one of ours"), to settle in story 48.
+- A new series: `series: "The Staff Room Creatures"`, `seriesOrder` from 1, with `creatures` in the tags. Stories 1 to 47 stay exactly as they are under "The Staff Room Gods".
+- No bridge story. The first story carries on in January (new little ones arriving, Alex and Felix as Reading Buddies) and must make sense to someone new: no recap of the finale, and any cameo god is introduced in a line.
+
+### Settled in creature story 1
+
+- **Why the gods can't just fix it:** "Not one of ours." Nobody made the creatures and nobody minds them, so a god can talk to one but can't command it, and a god's power does not reach what is inside one.
+- **Why creatures turn up:** word has got round among the old things that the school lets them in (a sparrow told Smok about the "room for one more" bench).
+- **Length:** about 45 minutes or more read aloud. It is a floor, not a cap: "stories should take the space they need to be told well" (the user, December 2026). Story 1 is about 8,900 words.

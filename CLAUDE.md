@@ -1,6 +1,6 @@
 # The Staff Room Gods
 
-Stories for the twins Alex and Felix (5, Year 1). In stories 1 to 47 a god or legend from a different mythology joins their school as new staff. From story 48 each story brings a mythical creature (a dragon, a selkie, a sphinx) to the same school, with the staff gods as cameos. Narrated with ElevenLabs. Published by the separate Stories app.
+Stories for the twins Alex and Felix (5, Year 1). In stories 1 to 47 a god or legend from a different mythology joins their school as new staff. In the second series, "The Staff Room Creatures" (its own `seriesOrder` from 1, `creatures` in the tags, starting January), each story brings a mythical creature (a dragon, a selkie, a sphinx) to the same school, with the staff gods as cameos. Narrated with ElevenLabs. Published by the separate Stories app.
 
 **Read first, always:** `docs/Story_Bible.md` (cast, standing rules, staff roster, running threads), then `docs/Story_Archive.md` (what has been written and how each ended), then `docs/God_Tracker.md` (what is next, gods and creatures). The method is in `docs/Story_Guide.md`; its section "The creatures series" says what changes for a creature story.
 
@@ -9,7 +9,7 @@ Stories for the twins Alex and Felix (5, Year 1). In stories 1 to 47 a god or le
 **Non-negotiables** (details in the Bible):
 - Alex and Felix get equal weight in every scene.
 - The cast is Alex, Felix, Willow, Maya, with Dot, Kenji, Ollie, Mister Harris and others as needed. Elfine and Marion appear (where they fit) in stories 2 to 29 only, and are retired from story 30 unless the user asks.
-- At least about 4,000 words, and up to about 6,000 when a story deserves the room. Short parts (the 16 to 18 part recipe is a rough guide, not a rule; vary the shape, see the Guide's "Story shapes"), a child "we" narrator, Year 2 to 3 reading level. Exceptions: a story may be told from one twin's point of view, and one story only (story 39, done; do not repeat) is told in the third person from Willow's point of view. Keep the twins' parents out of the stories.
+- Creature stories aim for about 45 minutes or more read aloud (about 7,500 words and up at the narrator's 160 to 170 words a minute). That is a floor, not a cap: a story takes the space it needs, so never cut a laugh, a payoff or a quiet moment to hit a number; the gods stories were about 4,000 to 6,000 words. Short parts (the 16 to 18 part recipe is a rough guide, not a rule; vary the shape, see the Guide's "Story shapes"), a child "we" narrator, Year 2 to 3 reading level. Exceptions: a story may be told from one twin's point of view, and one story only (story 39, done; do not repeat) is told in the third person from Willow's point of view. Keep the twins' parents out of the stories.
 - Pick the feeling first, then the god or creature; do not repeat the lesson of the last five stories.
 - An affirmation woven into the story, no notes page, no questions for the children afterwards.
 - End with a hook for the next god or creature and the twins saying "Monday" at exactly the same time, then "The End."
