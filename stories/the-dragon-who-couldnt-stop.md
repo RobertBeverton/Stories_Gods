@@ -7,7 +7,7 @@ tags: ["creatures", "polish", "dragon", "feelings"]
 gods: ["Smok Wawelski (Polish)", "Yu the Great (Chinese)", "Brigid (Irish)"]
 lore: smok-wawelski
 characters: ["Alex", "Felix", "Willow", "Maya", "Zosia", "Otis", "Dot", "Kenji", "Ollie", "Mister Harris", "Mister Yu", "Miss Lark", "Missus Tibbs", "Mrs Brigid"]
-icon: slavic
+icon: dragon
 publishDate: 2026-12-16
 draft: false
 audioDuration: 3069
