@@ -10,6 +10,56 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Zosia", "Otis", "Dot", "Kenji",
 icon: sun
 publishDate: 2026-12-17
 draft: false
+audioDuration: 4317
+parts:
+  - title: "Part One. Toast"
+    start: 0
+  - title: "Part Two. The Staff Room Is a Bird"
+    start: 204.4
+  - title: "Part Three. The, Not A"
+    start: 391.2
+  - title: "Part Four. What the Book Said"
+    start: 616.2
+  - title: "Part Five. Light and Mornings"
+    start: 869.88
+  - title: "Part Six. Summer on a Tuesday"
+    start: 1040.64
+  - title: "Part Seven. Tired Comes Out Sideways"
+    start: 1204.97
+  - title: "Part Eight. Too Hot"
+    start: 1416.49
+  - title: "Part Nine. Fire Drill"
+    start: 1566.81
+  - title: "Part Ten. Bedtime for a Phoenix"
+    start: 1741.69
+  - title: "Part Eleven. Nothing Happened"
+    start: 1933.58
+  - title: "Part Twelve. Sideways"
+    start: 2045.42
+  - title: "Part Thirteen. The Last Page"
+    start: 2178.46
+  - title: "Part Fourteen. So Tired"
+    start: 2383.46
+  - title: "Part Fifteen. A Sleepover with a Reason"
+    start: 2560.66
+  - title: "Part Sixteen. A Palm Tree in a Wheelbarrow"
+    start: 2711.3
+  - title: "Part Seventeen. Goodbye, Today"
+    start: 2898.66
+  - title: "Part Eighteen. Nobody Is Tired"
+    start: 3235.81
+  - title: "Part Nineteen. First Light"
+    start: 3356.85
+  - title: "Part Twenty. The Egg"
+    start: 3601.2
+  - title: "Part Twenty-One. The Sixteenth Little One"
+    start: 3864.16
+  - title: "Part Twenty-Two. The Right Way Round"
+    start: 4061.52
+  - title: "Part Twenty-Three. One Too Many"
+    start: 4196.43
+audioUrl: https://audio.kinly.download/legend-lane/the-phoenix-who-wasnt-tired.mp3?v=9aa3d020
+audioBytes: 69071557
 ---
 
 ## Part One. Toast
