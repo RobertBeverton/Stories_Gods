@@ -4,7 +4,7 @@ How to write Polish stories that Alex and Felix can follow on their own, enjoy, 
 
 It covers language and story shape. The cast and canon still come from `Story_Bible.md`. How the stories reach the app is in `Polish_Site_Plan.md`.
 
-**The Polish in this guide was drafted by Claude. Mum has checked the word bank; the rest is unchecked.** Mum's corrections win, here and in every story.
+**The Polish in this guide was drafted by Claude. Mum has confirmed the word bank and the level of the sample passage; the rest is unchecked.** Mum's corrections win, here and in every story.
 
 ## Who it is for
 
@@ -59,7 +59,7 @@ So the likelier causes are:
 2. **Too much going on.** A god, a myth, a school problem and a big cast, with no pictures and nobody to ask. One hard sentence is fine; hundreds in a row, each needing the last, are not.
 3. **Too many unknown words close together.** They follow 60 to 80% of the Polish they hear, so a story full of myth words loses them.
 
-This is still a theory until they've heard something. The passage under "How it should sound" is a quick way to test it.
+Mum has since agreed the level of the passage under "How it should sound", so the language is settled. Length is still a theory until they've heard a whole story.
 
 **So: keep the Polish rich, and make the story small.** Short, one clear thread, few characters, lots of help from the situation.
 
@@ -114,7 +114,7 @@ Too plain. Easy, but nobody would ask for it again:
 
 > Smok siedzi za drzwiami. Nikt go nie widzi. Smok jest smutny. Dlaczego? Bo kichnął. Bardzo, bardzo głośno.
 
-About right (Mum to check):
+**The benchmark.** Mum says this is the right level for them (December 2026). Hold every draft up against it:
 
 > Za drzwiami siedzi Smok, którego nikt jeszcze nie zauważył. Siedzi cichutko jak mysz, bo bardzo się wstydzi. Przed chwilą kichnął tak głośno, że wszystkie książki spadły z półki, a pan Harris schował się pod stołem.
 >
@@ -132,7 +132,14 @@ About right (Mum to check):
 >
 > A... a... A PSIK!
 
-**Try this on the boys.** Mum reads it once, with no pictures and no explaining. If they laugh at the wind, the level is right.
+Why it works, and what to copy:
+
+- One place, one thing happening, and a joke the listener is in on before pan Harris is.
+- Long sentences, but each one adds a single picture to the one before.
+- The words that matter (*Smok, drzwi, kichnął, ogon*) are all known. Harder ones (*wystaje, trząść się, troszeczkę*) sit where the scene explains them.
+- After every long sentence comes something short: a question, a line of talk, a sneeze.
+
+It is only about a minute long, so it settles the **language**, not the **length**. Ten minutes at this level is what the first story will test.
 
 ## Teaching a word without translating it
 
@@ -261,10 +268,11 @@ If a story is too hard, go back a step for the next one. After a summer in Polan
 |---|---|---|---|---|---|
 | God story in Polish (from a Claude chat) | before Dec 2026 | 30 to 40 min | not limited | "Too hard to listen to" | Much shorter, one thread, few characters |
 | Sample sentences (Mum's view, not tried on the boys) | Dec 2026 | | | The "hard" one was fine; the simple one was dull | Richer sentences, small story |
+| Sample passage, Smok's sneeze (about a minute) | Dec 2026 | | | Mum: right level | Use it as the benchmark |
 
 ## Still to settle
 
-- Mum's check of the cast table and the sample passage, and how the boys react to it.
+- Mum's check of the names and their endings in the cast table.
 - What Saturday school has covered.
 - Is 10 minutes comfortable, and is 15 too long? The first story will tell us.
 

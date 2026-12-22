@@ -111,7 +111,7 @@ Listen for: the boys' names sounding right, *Łiloł* sounding like Willow, a pr
 
 | Step | Who | What |
 |---|---|---|
-| 1 | Mum | Word bank: checked. Still to do: the sample passage and cast names in the guide |
+| 1 | Mum | Word bank: checked. Level: agreed. Still to do: the cast names in the guide |
 | 2 | You, Mum, the boys | Choose the voice |
 | 3 | Claude | App changes: done |
 | 4 | Claude, then Mum | Outline, draft and check story one |
