@@ -36,3 +36,6 @@ jobs:
         working-directory: Stories
       - run: node ../Stories/scripts/validate-world-data.mjs --strict --world legend-lane
         working-directory: Gods-PrimarySchool
+      # The Polish world lives in this repo too, under polish/.
+      - run: node ../../Stories/scripts/validate-world-data.mjs --strict --world polish
+        working-directory: Gods-PrimarySchool/polish

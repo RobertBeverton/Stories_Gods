@@ -169,7 +169,7 @@ Sounds do a lot of the work: *puk puk, kap kap, chlup, bum, trach, a psik, mniam
 ### Setting and ending (agreed December 2026)
 
 - **Saturday Polish school meets in the twins' own school building.** Everybody there speaks Polish, so nobody has to explain why, and it is something the boys really do. The staff and creatures who live there are around on Saturdays too.
-- **The hook and the word said together stay.** Here the twins say ***Sobota!*** at exactly the same time, and the story ends ***Koniec.***
+- **The hook and the word said together stay.** Somebody asks when they'll find out, and the twins say ***W sobotę!*** (On Saturday!) at exactly the same time, and the story ends ***Koniec.***
 
 ## Folklore to draw on
 
@@ -240,6 +240,14 @@ Ask the Saturday school teacher what this term covered and what comes next. Thos
 | Word | First story | Used again in | Did it stick? |
 |---|---|---|---|
 | | | | |
+
+## Listen for accidents
+
+These stories are only heard, so check how things sound as well as what they say:
+
+- **Never cut off *pierwszy*** (*Ja pier...*). It is the start of a very rude word.
+- **Colours for characters:** with no picture, "the white one goes first" can sound like something else. The goats are white and grey.
+- **Words that sound alike** in the same scene (*rudy* and *rury*).
 
 ## Checking a story
 

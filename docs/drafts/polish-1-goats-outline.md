@@ -1,6 +1,6 @@
 # Polish story 1, outline: "Ja pierwszy!" ("Me first!")
 
-**Status: Dad says yes; Mum is reading.** Nothing is drafted. The Polish lines are samples, not yet checked. The rules are in `docs/Polish_Guide.md`.
+**Status: agreed, and written: `polish/stories/ja-pierwszy.md`.** Where they differ, the story wins (the black goat became grey, and Aleks dodges the last BUM: *Nie tym razem, koziołku!*). The Polish lines are samples, not yet checked. The rules are in `docs/Polish_Guide.md`.
 
 ## In three sentences
 
