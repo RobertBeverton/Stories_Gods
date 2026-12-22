@@ -1,12 +1,12 @@
 # Polish stories in the app: plan
 
-How the Polish stories get into the Stories app on GitHub Pages. **Nothing here is built yet.** The writing guide is `Polish_Guide.md`.
+How the Polish stories get into the Stories app on GitHub Pages. **The app changes are built and tested** (branch `claude/youthful-faraday-euh8kk` in the Stories repo, not yet merged). The Polish world itself stays switched off until the first story is ready. The writing guide is `Polish_Guide.md`.
 
 ## The short version
 
 - Polish becomes its own world in the app, beside Legend Lane, with its own native Polish voice.
 - The files live **in this repo**, in a new `polish/` folder.
-- The `Stories` repo needs one small set of changes before the first story goes live.
+- The `Stories` repo needed one small set of changes, now made.
 - No new screens. Tapping a word for its meaning is left for later.
 
 ## What the boys will see
@@ -40,24 +40,42 @@ Story filenames must be different from every other story's in every world, use p
 
 ## Changes in the Stories repo
 
-I tried a made-up Polish story in a throwaway copy of the app. It was picked up from `polish/stories` as its own world, its page was built and the narrator's dry run worked. These are the gaps:
+Status: 2 to 6 are done, 1 waits for the first story, 7 is left for later. With them, a made-up Polish story in a throwaway copy built with no warnings, passed the strict check and got the Polish narrator settings.
 
 | # | Problem found | Change | Where | Needed for story one? |
 |---|---|---|---|---|
 | 1 | The world doesn't exist | Add an entry with `storiesPath: "polish/stories"` | `content-sources.json` | Yes |
 | 2 | Chapter headings must start with "Part", so "Część pierwsza" chapters are dropped and the strict check fails | Accept "Część" too | `scripts/world-data.mjs` | Yes |
 | 3 | The narrator reads voice settings from the top of the repo, so Polish would get Legend Lane's voice and respellings | Add an optional `narrationPath` for each world | `narrator/narrate.mjs` | Yes |
-| 4 | No speed or language setting | Add optional `speed` and `languageCode` to `narrator.json`, and include both in the audio cache key, or a new speed would replay the old audio | `narrator/narrate.mjs` | Yes |
+| 4 | No speed or language setting | Optional `languageCode` and `speed` in `narrator.json`, both part of the audio cache key. `speed` is refused with `eleven_v4`, which has none | `narrator/narrate.mjs` | Yes |
 | 5 | Polish letters are lost in web addresses ("szkoła" becomes `szko-a`) | Turn ł into l, ó into o and so on | `scripts/slugify.mjs` | Yes, because addresses should not change later |
-| 6 | Every page is marked as English, so a browser may offer to translate it and screen readers use the wrong voice | Mark Polish stories as Polish | story page template | Worth doing now |
+| 6 | Every page is marked as English, so a browser may offer to translate it and screen readers use the wrong voice | A world can set `lang`, which marks its story text | story page template | Worth doing now |
 | 7 | Searching "lodka" won't find "łódka" | Ignore accents in search | `site/assets/js/selectors.mjs` | No |
 
-Every new setting is optional. With none set, the English worlds must send exactly the same request as today, so nothing already recorded changes. Each change gets a test. The two existing series names have no accents, so change 5 leaves their addresses alone.
+Every new setting is optional. Building all the existing worlds before and after gave the same addresses and the same pages, and the English narrator requests are unchanged.
+
+The entry to add for change 1, when the first story is ready:
+
+```json
+{
+  "name": "polish",
+  "title": "Po polsku",
+  "tagline": "Historie po polsku",
+  "accent": "raspberry",
+  "icon": "slavic",
+  "lang": "pl",
+  "repo": "https://github.com/RobertBeverton/Stories_Gods.git",
+  "ref": "main",
+  "storiesPath": "polish/stories",
+  "narrationPath": "polish/narration",
+  "localPath": "../Gods-PrimarySchool"
+}
+```
 
 ## Changes in this repo
 
 1. Add the `polish/` folder and its narration settings.
-2. Add a check for `polish` beside the Legend Lane one in `.github/workflows/build.yml`.
+2. Once the Stories changes are merged, add a check for `polish` beside the Legend Lane one in `.github/workflows/build.yml`.
 3. Pushing to `main` already rebuilds the site, so there is nothing to add there.
 4. After story one works, turn the guide's checking steps into a skill. Doing it sooner would lock in untested rules.
 
@@ -87,15 +105,15 @@ Test text:
 
 Listen for: the boys' names sounding right, *Łiloł* sounding like Willow, a proper sneeze, a real difference between the whisper and the shout, and ą, ę, ś, ć, sz and cz all clear.
 
-**Speed.** Start at about 0.9 of normal and adjust by ear. If slowing it sounds odd, choose a naturally slower voice and get the pace from short sentences. Before building change 4, confirm in ElevenLabs' own documentation that the narrator's current model (`eleven_v4`) accepts a speed and a Polish language code. I couldn't confirm either; if it doesn't, the Polish world can use a different model without affecting the others.
+**Speed.** The narrator's model, `eleven_v4`, [has no speed setting](https://github.com/elevenlabs/skills/blob/main/text-to-speech/references/voice-settings.md), so **pick a voice that is naturally slow and clear**, and test it on Eleven v4. Short sentences and full stops slow it further. If every voice is still too quick, the Polish world can use an older model that has a speed setting, without affecting the others.
 
 ## Order of work
 
 | Step | Who | What |
 |---|---|---|
-| 1 | You and Mum | Check the word bank; agree the Saturday setting and the names above |
+| 1 | Mum | Check the word bank and the Polish in the guide; send a Kicia Kocia page |
 | 2 | You, Mum, the boys | Choose the voice |
-| 3 | Claude | App changes 1 to 6 in the Stories repo, except that the new world (change 1) waits for step 6 |
+| 3 | You | Merge the app changes (made, on the branch) |
 | 4 | Claude, then Mum | Outline, draft and check story one |
 | 5 | You | Record Part One, try it on the boys, then record it all and upload (your computer, your ElevenLabs key) |
 | 6 | Claude | Publish the story here **first**, then switch on the `polish` world in Stories |

@@ -14,6 +14,25 @@ It covers language and story shape. The cast and canon still come from `Story_Bi
 - They can't read Polish yet, so **these stories are heard, not read**.
 - They will usually listen alone. In Poland an adult may listen too.
 
+## The level: one step up from Kicia Kocia
+
+This is Mum's yardstick, and it settles most arguments about a sentence. Kicia Kocia (Anita Głowińska's picture books) is about a small cat's everyday life, told in natural, simple Polish.
+
+| Like Kicia Kocia | One step up |
+|---|---|
+| Everyday words and real, natural sentences | A few new words, taught by the story |
+| One small thing happens | One problem that grows and gets sillier |
+| Home, nursery, the beach | Saturday school, with somebody out of a Polish legend in it |
+| A very young child's worries | A five-year-old's jokes and a bit of danger |
+| Pictures show what is happening | No pictures, so sounds, repeats and talking do that job |
+| One short book | Three short parts, each about the size of one book |
+
+**The test for any sentence:** would it sound at home in a Kicia Kocia book, or just one shelf above? If it sounds like a book of legends, rewrite it.
+
+Borrow the level only, never the characters, plots or text. Those belong to the author.
+
+*To do: a photo of a page or two from a book the boys follow easily, and how long it takes to read aloud. The numbers below are estimates until then.*
+
 ## Why the first try was too hard
 
 It was a normal god story, 30 to 40 minutes long, in Polish. That stacks three problems:
@@ -32,9 +51,10 @@ So a Polish story can't be an English story translated. It is a smaller story, p
 | Words | 4,000 to 12,500 | about 1,600 to 1,800 (550 to 600 a part) |
 | Words they already know | not counted | at least 95%, aiming for 98% |
 | New words | 2 or 3 stretch words | 6 at most, each heard 8 times or more |
-| Sentence length | about 9 words | about 5 or 6, rarely over 10 |
+| Sentence length | about 9 words | about 6 to 8, rarely over 12 |
 | Characters speaking | up to about 6 at once | 2 or 3 in a scene, 5 in the story |
 | Places | as many as needed | 1 or 2 |
+| Legend | a whole myth retold | one figure and one fact about them |
 
 The word counts assume a slow voice at about 110 to 120 words a minute. Correct them after the first recording.
 
@@ -62,7 +82,8 @@ Other rules:
 **Prefer**
 
 - Who, does what, to what. One idea per sentence: *Feliks ma czapkę. Czapka jest mokra.*
-- The simple links: *i, a, ale, bo, potem, teraz, nagle*.
+- The simple links: *i, a, ale, bo, więc, potem, teraz, nagle*.
+- Short everyday joined sentences, one join at most: *Zosia mówi, że to smok. Kiedy pada, Willow śpi. Smok chce, żeby było cicho.* Children hear these all day.
 - One tense for the telling. Past is natural for a story (*Smok spał*).
 - Lots of talking, in short lines people really say: *Co to jest? Gdzie jest smok? Nie wiem! Chodź tu! Uwaga! Daj mi to. Pomóż mi!*
 - Questions the narrator answers straight away: *Dlaczego? Bo kichnął.*
@@ -70,9 +91,9 @@ Other rules:
 
 **Avoid**
 
-- *który / która / które* clauses. Make two sentences.
+- *który / która / które* in the middle of a sentence. A short one at the end is fine: *To jest kot, który lubi ryby.*
 - *-ąc* and *-wszy* forms (*idąc*, *zobaczywszy*).
-- *żeby* and *gdyby* chains, passives, and nouns made from verbs (*sprzątanie*, *szukanie*).
+- Two joins in one sentence, *gdyby*, passives, and nouns made from verbs (*sprzątanie*, *szukanie*).
 - Unusual word order.
 - Long number phrases (*pięcioro dzieci*). Use one, two, three, or *dużo*.
 
@@ -107,15 +128,35 @@ Sounds do a lot of the work: *puk puk, kap kap, chlup, bum, trach, a psik, mniam
 
 - **One problem, one place, one joke that grows.** Something repeats three or four times and gets sillier each time. Being able to guess what's coming is what lets them relax and listen.
 - **A refrain they can shout**, two to five words, at least six times: *Jeden łyk i stop!* The last time, it means something new.
-- **Start with something they already know.** A story they love in English, told small in Polish, is easier because they know what happens. This is the best bet for story one: the dragon who couldn't stop drinking already has Zosia, Smok, a refrain and lots of repeating.
-- **Draw on Polish legends and folk tales they may meet at Saturday school.** The list is in `God_Tracker.md` under Polish.
+- **New stories, drawn from Polish folklore**, not retellings of the English ones. See "Folklore to draw on" below.
+- **Use less.** One figure, one fact about them, one problem. If the legend needs a king, a curse and a war to make sense, take the one funny bit and leave the rest.
+- **What they already know carries the plot:** the school, Willow, Zosia, Smok, and the same shape every time. They always know roughly where they are.
 - **Say the important thing twice.** If missing one sentence would lose the plot, repeat it in someone's answer.
 - **Keep the English guide's heart:** equal weight for the twins, peril that ends kindly, no villain, warm ending, one affirmation. In Polish the affirmation is a single short sentence.
 
-### Setting and ending (suggested, not yet agreed)
+### Setting and ending (agreed December 2026)
 
 - **Saturday Polish school meets in the twins' own school building.** Everybody there speaks Polish, so nobody has to explain why, and it is something the boys really do. The staff and creatures who live there are around on Saturdays too.
 - **The hook and the word said together stay.** Here the twins say ***Sobota!*** at exactly the same time, and the story ends ***Koniec.***
+
+## Folklore to draw on
+
+From memory: check the original tale before using any of them. The simplest are first.
+
+| Who | The one thing to use | A small story in it | Words it could teach | Take care |
+|---|---|---|---|---|
+| **Koziołki poznańskie**, the two goats on Poznań's town hall clock | At noon two goats come out and butt heads | Two goats in the school who won't stop bumping heads. Bum! Two brothers, two goats | *kozioł, wieża, zegar, róg, bum* | In the legend they are meant for dinner. Leave that out, or make it a near miss |
+| **Krasnoludki / skrzaty**, the little house people | They help at night, and like milk | Somebody tidies the classroom at night, but puts everything in the wrong place | *skrzat, sprzątać, bałagan, noc* | From old tales only |
+| **Bazyliszek**, the Warsaw basilisk | Its look turns you to stone; a mirror beats it | Whoever it looks at freezes, like musical statues, until it sees itself and laughs | *kamień, lustro, patrzeć, stop* | Frozen for a moment, never dead |
+| **Lajkonik**, the Kraków horseman | He dances through town; a tap of his mace is lucky | He is very loud, and it is quiet time | *koń, taniec, bęben, szczęście* | The costume and its history need care |
+| **Katarzynki**, the Toruń gingerbread | Hearts and shapes that smell wonderful | A smell runs round the school and everyone follows it | *piernik, miód, zapach, serce* | None |
+| **Złota Kaczka**, the golden duck of Warsaw | Spend all the gold in a day, and only on yourself | It is hard to spend it all on yourself when your friends are hungry | *złoty, kaczka, moneta, dzielić się* | She is an enchanted princess: more plot than we need |
+| **Syrenka**, the Warsaw mermaid | She sings; fishermen caught her and let her go | A song from the sink | *śpiewać, rzeka, ogon, sieć* | The English series is heading for a selkie, so not soon |
+| **Smok Wawelski** | Already lives at the school | A regular friend, not the star | | His own tale has been told in English |
+
+**Suggested first story: the two goats.** One joke that repeats, a noise to shout, no backstory, and a pair for the twins to recognise.
+
+Later, when they're ready for more plot: Skarbnik, Leszy, Kwiat paproci (the fern flower), Pan Twardowski.
 
 ## The cast in Polish
 
@@ -182,10 +223,9 @@ Ask the Saturday school teacher what this term covered and what comes next. Thos
 
 Change **one** thing at a time, after two stories in a row that they finished happily and asked to hear again.
 
-1. **Start:** the targets above, with a story they already know.
-2. **Next:** a brand-new story, same limits.
-3. **Then:** eight new words, or slightly longer sentences, or a quicker voice.
-4. **Later:** 20 minutes, a third place, a bigger cast.
+1. **Start:** the targets above.
+2. **Next:** eight new words, or slightly longer sentences, or a quicker voice.
+3. **Later:** 20 minutes, a third place, a bigger cast.
 
 If a story is too hard, go back a step for the next one. After a summer in Poland they may be ready to jump.
 
@@ -198,7 +238,7 @@ If a story is too hard, go back a step for the next one. After a summer in Polan
 ## Still to settle
 
 - Mum's pass over the word bank and the cast table.
-- The Saturday setting, and *Sobota!* in place of "Monday".
+- A sample page or two of Kicia Kocia, to set the level properly.
 - What Saturday school has covered.
 - Is 15 minutes right? The first story will tell us; the three parts mean it can be cut to 10 without rewriting.
 
