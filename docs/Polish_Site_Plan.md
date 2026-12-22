@@ -1,6 +1,6 @@
 # Polish stories in the app: plan
 
-How the Polish stories get into the Stories app on GitHub Pages. **The app changes are built and tested** (branch `claude/youthful-faraday-euh8kk` in the Stories repo, not yet merged). The Polish world itself stays switched off until the first story is ready. The writing guide is `Polish_Guide.md`.
+How the Polish stories get into the Stories app on GitHub Pages. **The app changes are built, tested and merged** into `main` in the Stories repo (December 2026). The Polish world itself stays switched off until the first story is ready. The writing guide is `Polish_Guide.md`.
 
 ## The short version
 
@@ -75,7 +75,7 @@ The entry to add for change 1, when the first story is ready:
 ## Changes in this repo
 
 1. Add the `polish/` folder and its narration settings.
-2. Once the Stories changes are merged, add a check for `polish` beside the Legend Lane one in `.github/workflows/build.yml`.
+2. With the first story, add a check for `polish` beside the Legend Lane one in `.github/workflows/build.yml`.
 3. Pushing to `main` already rebuilds the site, so there is nothing to add there.
 4. After story one works, turn the guide's checking steps into a skill. Doing it sooner would lock in untested rules.
 
@@ -91,17 +91,17 @@ You need your ElevenLabs account for this; I can't listen to voices.
 
 Test text:
 
-> Była sobota rano. Aleks i Feliks weszli do szkoły. Cicho! Co to było?
+> Jest sobota rano. Aleks i Feliks wchodzą do szkoły. Cicho! Co to jest?
 >
 > A PSIK!
 >
-> Pod stołem ktoś siedział. Był brązowy i zielony. Miał długi ogon i żółtą czapkę.
+> Pod stołem ktoś siedzi. Jest brązowy i zielony. Ma długi ogon i żółtą czapkę.
 >
-> — Dzień dobry — powiedział cicho.
+> — Dzień dobry — mówi cicho.
 >
-> — Smok! — krzyknęła Zosia. — Co ty tu robisz?
+> — Smok! — krzyczy Zosia. — Co ty tu robisz?
 >
-> Kotka Łiloł spojrzała na niego. A potem ziewnęła.
+> Kotka Łiloł patrzy na niego. A potem ziewa.
 
 Listen for: the boys' names sounding right, *Łiloł* sounding like Willow, a proper sneeze, a real difference between the whisper and the shout, and ą, ę, ś, ć, sz and cz all clear.
 
@@ -111,9 +111,9 @@ Listen for: the boys' names sounding right, *Łiloł* sounding like Willow, a pr
 
 | Step | Who | What |
 |---|---|---|
-| 1 | Mum | Check the word bank and the Polish in the guide; send a Kicia Kocia page |
+| 1 | Mum | Check the word bank and the Polish in the guide |
 | 2 | You, Mum, the boys | Choose the voice |
-| 3 | You | Merge the app changes (made, on the branch) |
+| 3 | Claude | App changes: done |
 | 4 | Claude, then Mum | Outline, draft and check story one |
 | 5 | You | Record Part One, try it on the boys, then record it all and upload (your computer, your ElevenLabs key) |
 | 6 | Claude | Publish the story here **first**, then switch on the `polish` world in Stories |
