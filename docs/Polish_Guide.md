@@ -4,7 +4,7 @@ How to write Polish stories that Alex and Felix can follow on their own, enjoy, 
 
 It covers language and story shape. The cast and canon still come from `Story_Bible.md`. How the stories reach the app is in `Polish_Site_Plan.md`.
 
-**The Polish in this guide was drafted by Claude and has not yet been checked by a fluent speaker.** Mum's corrections win, here and in every story.
+**The Polish in this guide was drafted by Claude. Mum has checked the word bank; the rest is unchecked.** Mum's corrections win, here and in every story.
 
 ## Who it is for
 
@@ -27,7 +27,7 @@ This is Mum's yardstick, and it settles most arguments about a sentence. Kicia K
 | Pictures show what is happening | No pictures, so sounds, repeats and talking do that job |
 | One book of about 400 words | Three parts, each about the size of one book |
 
-**The test for any sentence:** would it sound at home in a Kicia Kocia book, or just one shelf above? If it sounds like a book of legends, rewrite it.
+**The test for any sentence:** read it aloud. Would Mum enjoy saying it, and would the boys get it first time? Kicia Kocia is the floor, not the target: **if it sounds choppy or babyish, it is too simple.**
 
 Borrow the level only, never the characters, plots or text. Those belong to the author.
 
@@ -45,17 +45,23 @@ Counted from *Kicia Kocia na rowerze* (she gets a bike and learns to ride it):
 - **The same thing happens again and again** (the next day, and the next, and the next) until something changes.
 - **Some words are harder than you'd expect** (parts of a bike, *to lose your balance*), said once, with a picture. We have no pictures, so **we can't do that**: a hard word is one of the six and gets repeated, or it goes.
 
-So a 15-minute story is about four of these books in a row with nothing to look at. That is why the first one should be shorter.
+So a 15-minute story is about four of these books in a row with nothing to look at. That is why the first one should be shorter. Take the **length and the smallness** from these books; our sentences can be richer.
 
 ## Why the first try was too hard
 
-It was a normal god story, 30 to 40 minutes long, in Polish. That stacks three problems:
+It was a normal god story, 30 to 40 minutes long, in Polish, and the boys said it was too hard to listen to.
 
-1. **Too many unknown words.** At 60 to 80%, they miss roughly one word in every three to five. A study of second-language listeners (van Zeeland and Schmitt) recommended knowing about 95% of the words to follow a spoken story. It tested stories of about two minutes, so a longer one needs at least that.
-2. **Nothing to lean on.** TV has pictures, and Mum can point or say it again. A voice in an app can't.
-3. **Too long.** Listening in the weaker language is tiring. Once they lose the thread, the rest is noise.
+Our first theory was the language, and this guide began with very short, plain sentences. **Mum corrected that (December 2026):** they know everything in the word bank, they would understand the sentence we had marked "too hard", and the simplified one wasn't as good to hear.
 
-So a Polish story can't be an English story translated. It is a smaller story, planned in Polish from the start. **The ideas and jokes stay as clever as ever; only the language gets simpler.** They are bright five-year-olds, and a babyish story will lose them as fast as a hard one.
+So the likelier causes are:
+
+1. **Too long.** Listening in the weaker language is tiring, and 30 to 40 minutes is a lot of it.
+2. **Too much going on.** A god, a myth, a school problem and a big cast, with no pictures and nobody to ask. One hard sentence is fine; hundreds in a row, each needing the last, are not.
+3. **Too many unknown words close together.** They follow 60 to 80% of the Polish they hear, so a story full of myth words loses them.
+
+This is still a theory until they've heard something. The passage under "How it should sound" is a quick way to test it.
+
+**So: keep the Polish rich, and make the story small.** Short, one clear thread, few characters, lots of help from the situation.
 
 ## The targets
 
@@ -63,71 +69,76 @@ So a Polish story can't be an English story translated. It is a smaller story, p
 |---|---|---|
 | Length | 25 to 75 minutes | first story about 10 minutes, then up to 15; always three parts |
 | Words | 4,000 to 12,500 | first story about 1,200 (400 a part), then up to 1,700 |
-| Words they already know | not counted | at least 95%, aiming for 98% |
-| New words | 2 or 3 stretch words | 6 at most, each heard 8 times or more |
-| Sentence length | about 9 words | about 6, rarely over 10 |
+| Words they already know | not counted | about 95% |
+| Words the story teaches | 2 or 3 stretch words | about 6, each heard several times |
+| Sentence length | about 9 words | mixed: many of 3 to 8, some of 10 to 15 |
 | Characters speaking | up to about 6 at once | 2 or 3 in a scene, 5 in the story |
 | Places | as many as needed | 1 or 2 |
 | Legend | a whole myth retold | one figure and one fact about them |
 
 The word counts assume a slow voice at about 110 to 120 words a minute. Correct them after the first recording.
 
-**Six new words is a real limit.** Six words heard eight times each is 48 words, already 4% of a 1,200-word story. Nearly everything else has to be familiar.
-
 **Three short parts** mean the story can stop after any part. Each part has its own small problem and laugh, and Parts Two and Three open with one or two sentences saying where we are.
 
 ## Choosing the words
 
-Sort every word in the draft into one of three groups:
-
-- **Known.** In the word bank below and ticked by Mum. Use freely.
-- **New.** The six words this story teaches. Choose them at the outline stage. Prefer things you can hear, do or picture (*łyk*, *kichać*, *dziura*) over ideas (*odwaga*, *cierpliwość*).
-- **Everything else.** Replace it, or cut the sentence.
+- **The word bank is the least they know, not the limit.** Use any everyday word Mum would say at home without thinking.
+- **About six words are the story's own.** Choose them at the outline stage and bring them back throughout. Things you can hear, do or picture (*łyk*, *dziura*, *róg*) stick better than ideas (*cierpliwość*).
+- **Other unusual words are welcome one at a time**, when the sentence around them makes the meaning plain. Two in one sentence is too many.
+- **If the plot depends on a word, it must be known or taught.** They can miss a describing word and be fine; they can't miss the word for the thing everyone is looking for.
 
 Other rules:
 
 - **Use the word Mum uses.** If the cat at home is *kotek*, write *kotek*. Children often know the small form better (*domek*, *piesek*, *czapeczka*).
-- **One thing, one word.** Don't vary for style. If he *krzyczy* once, he *krzyczy* every time. This is the opposite of the English guide's advice.
+- **Things keep one name.** A *kozioł* stays a *kozioł*. Actions can vary (*mówi, szepcze, woła, krzyczy*), because that is what makes it good to listen to.
 - **Words close to English help** (*banan*, *telefon*, *zoo*, *robot*, *pizza*), as long as they mean the same thing.
-- **Avoid** idioms, proverbs, puns, old fairy-tale language (*niegdyś*, *rzekł*, *ujrzał*) and little linking words that carry the logic (*mimo że*, *jednakże*, *natomiast*).
+- **Avoid** old fairy-tale language (*niegdyś*, *rzekł*, *ujrzał*), bookish linking words (*jednakże*, *natomiast*), and jokes that only work if you know an idiom.
 
 ## Building the sentences
 
-**Prefer**
+**Good Polish first.** It should sound like a good storyteller at bedtime, not a language course.
 
-- Who, does what, to what. One idea per sentence: *Feliks ma czapkę. Czapka jest mokra.*
-- The simple links: *i, a, ale, bo, więc, potem, teraz, nagle*.
-- Short everyday joined sentences, one join at most: *Zosia mówi, że to smok. Kiedy pada, Willow śpi. Smok chce, żeby było cicho.* Children hear these all day.
-- **The present tense** for the telling, as Kicia Kocia does: *Smok śpi. Feliks otwiera drzwi.* Use the past only for something just finished: *Smok kichnął!*
-- Lots of talking, in short lines people really say: *Co to jest? Gdzie jest smok? Nie wiem! Chodź tu! Uwaga! Daj mi to. Pomóż mi!*
-- Questions the narrator answers straight away: *Dlaczego? Bo kichnął.*
-- The name again rather than *on*, *jego* or *mu* when two boys are in the scene. Polish often drops "he" altogether, and then nobody knows which twin it was.
+- **Mix long and short.** A rolling sentence, then a tiny one: *Kichnął tak głośno, że wszystkie książki spadły z półki. A PSIK!* A row of tiny sentences is dull to hear.
+- **Joined sentences are fine:** *że, żeby, bo, ponieważ, kiedy, który*. Two joins in a sentence is plenty.
+- **The present tense** for the telling, as Kicia Kocia does, with the past for what has just happened: *Smok się wstydzi, bo kichnął.*
+- **Lots of talking**, in lines people really say: *Kto to zrobił? Nie wiem! Chodź tu! Uwaga! O nie, znowu!*
+- **Say who.** With two boys in a scene, use the name rather than *on*, *jego* or *mu*. Polish often drops "he" altogether, and then nobody knows which twin it was.
+- **Avoid** *-wszy* forms (*zobaczywszy*), long strings of nouns, and word order you'd only see in print.
+- **Leave space.** After an important or funny moment, use something short and easy so they can catch up.
 
-**Avoid**
+**The "we" narrator stays.** The present tense helps: *idziemy* and *widzimy* are easier on the ear than *poszliśmy* and *zobaczyliśmy*. Let "we" open and close the story and give the jokes, and have Aleks, Feliks and the others do most of the action.
 
-- *który / która / które* in the middle of a sentence. A short one at the end is fine: *To jest kot, który lubi ryby.*
-- *-ąc* and *-wszy* forms (*idąc*, *zobaczywszy*).
-- Two joins in one sentence, *gdyby*, passives, and nouns made from verbs (*sprzątanie*, *szukanie*).
-- Unusual word order.
-- Long number phrases (*pięcioro dzieci*). Use one, two, three, or *dużo*.
+### How it should sound
 
-**The "we" narrator stays, but lightly.** The present tense helps here too: *idziemy* and *widzimy* are much easier than *poszliśmy* and *zobaczyliśmy*. Let "we" open and close the story and give the jokes, and have Aleks, Feliks and the others do most of the action.
+Too plain. Easy, but nobody would ask for it again:
 
-### The same moment, twice
+> Smok siedzi za drzwiami. Nikt go nie widzi. Smok jest smutny. Dlaczego? Bo kichnął. Bardzo, bardzo głośno.
 
-Too hard:
+About right (Mum to check):
 
-> Smok, którego nikt jeszcze nie zdążył zauważyć, przycupnął za drzwiami, ponieważ zawstydził się swojego ogromnego kichnięcia.
+> Za drzwiami siedzi Smok, którego nikt jeszcze nie zauważył. Siedzi cichutko jak mysz, bo bardzo się wstydzi. Przed chwilą kichnął tak głośno, że wszystkie książki spadły z półki, a pan Harris schował się pod stołem.
+>
+> — Kto to zrobił? — pyta pan Harris spod stołu.
+>
+> Nikt nie odpowiada. Aleks patrzy na Feliksa, a Feliks patrzy na drzwi, zza których wystaje długi, zielony ogon.
+>
+> — To chyba wiatr — mówi Feliks.
+>
+> — Bardzo silny wiatr — dodaje Aleks.
+>
+> I wtedy ogon zaczyna się trząść. Najpierw troszeczkę, potem coraz mocniej.
+>
+> — O nie — szepcze Zosia. — Znowu!
+>
+> A... a... A PSIK!
 
-Right:
-
-> Smok siedzi za drzwiami. Nikt go nie widzi. Smok jest smutny. Dlaczego? Bo kichnął. Bardzo, bardzo głośno. A PSIK!
-
-Nothing funny was lost. The second is easier to follow and better to listen to.
+**Try this on the boys.** Mum reads it once, with no pictures and no explaining. If they laugh at the wind, the level is right.
 
 ## Teaching a word without translating it
 
 There is no English in the story, no glossary and no quiz. The story explains each new word by itself:
+
+These are for the story's own six words, not every word.
 
 1. **Say it where the meaning is obvious**, with a sound or action next to it: *Smok pije. Gul, gul, gul. Jeden łyk. Drugi łyk.*
 2. **Say it again within two or three sentences.** One mention is wasted.
@@ -194,7 +205,7 @@ Keep it to these at first. They aren't reading, so spell names in the way that m
 
 ## The word bank
 
-**These are guesses at what a child with their background knows.** Mum: tick, cross out and add. Anything they'd hesitate over isn't "known".
+**Mum has confirmed they know all of these (December 2026).** It is the least they know, not a limit. Add words as they turn up.
 
 | Group | Words |
 |---|---|
@@ -227,8 +238,8 @@ Ask the Saturday school teacher what this term covered and what comes next. Thos
 
 1. **Outline first.** The problem, refrain, six new words and what happens in each part. Easy to fix here.
 2. **Draft in Polish**, never by translating English prose.
-3. **Word check.** List every word that isn't in the bank or one of the six. Replace each one, or cut it.
-4. **Mum reads it aloud.** She fixes the Polish, anything no real person would say, and any word the boys won't know. **Nothing is recorded before this.** Each fix goes into this guide or the word bank.
+3. **Word check.** List the words that might be unknown for Mum to look at. Replace one only if the plot depends on it or there are too many close together.
+4. **Mum reads it aloud.** She fixes the Polish, any word the boys won't know, and anything flat or awkward to say. **Nothing is recorded before this.** Each fix goes into this guide or the word bank.
 5. **Try Part One on the boys** before paying to record the rest, read by Mum or as a short recording.
 6. **Watch, don't quiz.** Good signs: they laugh in the right places, shout the refrain, ask for the next part. Bad signs: wandering off, asking for English, laughing only at the noises.
 7. **Write it in the log.**
@@ -239,7 +250,7 @@ Change **one** thing at a time, after two stories in a row that they finished ha
 
 1. **Start:** about 10 minutes, with the targets above.
 2. **Next:** about 15 minutes, same limits.
-3. **Then:** eight new words, or slightly longer sentences, or a quicker voice.
+3. **Then:** a bit more plot, or a quicker voice.
 4. **Later:** 20 minutes, a third place, a bigger cast.
 
 If a story is too hard, go back a step for the next one. After a summer in Poland they may be ready to jump.
@@ -248,14 +259,15 @@ If a story is too hard, go back a step for the next one. After a summer in Polan
 
 | Story | Date | Length | New words | How it went | Change for next time |
 |---|---|---|---|---|---|
-| God story in Polish (from a Claude chat) | before Dec 2026 | 30 to 40 min | not limited | "Too hard to listen to" | Everything in this guide |
+| God story in Polish (from a Claude chat) | before Dec 2026 | 30 to 40 min | not limited | "Too hard to listen to" | Much shorter, one thread, few characters |
+| Sample sentences (Mum's view, not tried on the boys) | Dec 2026 | | | The "hard" one was fine; the simple one was dull | Richer sentences, small story |
 
 ## Still to settle
 
-- Mum's pass over the word bank and the cast table.
+- Mum's check of the cast table and the sample passage, and how the boys react to it.
 - What Saturday school has covered.
 - Is 10 minutes comfortable, and is 15 too long? The first story will tell us.
 
 ## Source
 
-Van Zeeland and Schmitt's study of word knowledge and listening, as discussed in [How much vocabulary is needed to use English?](https://www.cambridge.org/core/journals/language-teaching/article/how-much-vocabulary-is-needed-to-use-english-replication-of-van-zeeland-schmitt-2012-nation-2006-and-cobb-2007/1D217A56A2E0056E67802A6A8360FDDE). It isn't about five-year-olds growing up with two languages, so treat 95% as a sensible starting point. The other numbers here (six words, eight times, sentence length) are judgement, to be adjusted from the log.
+Van Zeeland and Schmitt's study of word knowledge and listening, as discussed in [How much vocabulary is needed to use English?](https://www.cambridge.org/core/journals/language-teaching/article/how-much-vocabulary-is-needed-to-use-english-replication-of-van-zeeland-schmitt-2012-nation-2006-and-cobb-2007/1D217A56A2E0056E67802A6A8360FDDE). It isn't about five-year-olds growing up with two languages, so treat 95% as a sensible starting point. The other numbers here (six words, sentence length) are judgement, to be adjusted from the log.
