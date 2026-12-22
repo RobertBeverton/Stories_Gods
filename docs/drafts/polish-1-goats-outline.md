@@ -1,6 +1,6 @@
 # Polish story 1, outline: "Ja pierwszy!" ("Me first!")
 
-**Status: outline for you and Mum to change.** Nothing is drafted. The Polish lines are samples, not yet checked. The rules are in `docs/Polish_Guide.md`.
+**Status: Dad says yes; Mum is reading.** Nothing is drafted. The Polish lines are samples, not yet checked. The rules are in `docs/Polish_Guide.md`.
 
 ## In three sentences
 
@@ -27,6 +27,7 @@ Two goats are stuck in the school's front door, because each of them wants to go
 - **BUM!** Not them. It came from the corridor. Pan Harris says it's only the pipes. **BUM!** Very big pipes, says Feliks.
 - In the front doorway are two bottoms and two tails: a white goat and a black goat, stuck fast. *Ja pierwszy! Nie, ja! BUM!*
 - Pan Harris is learning Polish on Saturdays. *To są... konie?* Everybody: *Nie! To są koziołki!*
+- The twins know about goats: they have fed some. Feliks knows that a goat will stop for anything if there's something to eat. Aleks knows something more important, and he has both hands over his bottom: *Nigdy nie odwracaj się tyłem do kozła!* (Never turn your back on a goat!) How does he know? *Bo wiem.* (I just know.) *Dwa razy,* says Feliks. (Twice.)
 - Willow walks up, looks at them, and goes out through her own little cat flap. Then she comes back in, just because she can.
 - Zosia knows these two. Babcia took her to see them: they live in Poznań, up on a tower by a big clock, and every day at twelve they bump heads.
 - Aleks looks up at our clock. One minute to twelve. He looks again. Still one minute to twelve. **The clock has stopped.**
@@ -49,8 +50,8 @@ Two goats are stuck in the school's front door, because each of them wants to go
 - At last somebody listens. Aleks sees *where* she is sitting. Feliks sees *why*: the school has **two** front doors, side by side, and only one of them is open.
 - It has two locks, and each twin has a key. *Raz, dwa, trzy, razem!* They turn them together. The second door is stiff: one push, nothing; two pushes, a creak; everybody pushes, and it swings open.
 - Pop! The goats are free. They look at the wide, wide doorway. *Ty pierwszy?* says one. *Razem,* says the other. Out they go, side by side.
-- Under the clock: **twelve BUMs**, counted out loud, one to twelve. After the ninth they stop to eat some grass, and everyone has to wait.
-- The clock jumps. It's twelve! Pan Harris: *Koniec lekcji!*
+- Under the clock: **twelve BUMs**, counted out loud, one to twelve. After the ninth they stop to eat some grass. Feliks, who knows goats, holds out one last handful in just the right place, and they carry on.
+- The clock jumps. It's twelve! Pan Harris is so pleased that he turns round to tell everybody. *Koniec lek...* Aleks: *Nie! Nie tyłem!* **BUM!** That's thirteen. (He's fine. He sits down in a bush.)
 - The goats: *Obaj jesteśmy pierwsi!* They trot off down the lane, because tomorrow at twelve people will be waiting in Poznań. From far away: *Ty pierwszy! — Nie, ty!* ... bum.
 - Aleks and Feliks walk out through the big doors. Not Aleks first. Not Feliks first.
 - **Hook:** Zosia runs back for her rabbit. The classroom has been tidied, in about a minute, by nobody. And everything is in the wrong place: shoes on the bookshelf, books in the sink. On the floor are some very, very small footprints. When will we find out? *Sobota!* say Aleks and Feliks, at exactly the same time. ***Koniec.***
@@ -63,6 +64,8 @@ Two goats are stuck in the school's front door, because each of them wants to go
 |---|---|
 | The twins stick in a doorway (1) | They walk out side by side (3) |
 | Willow's cat flap (1), Willow miaowing (2) | She knew about the other door all along (3) |
+| *Never turn your back on a goat* (1) | Pan Harris turns his back (3) |
+| Goats stop for food (1) | The grass after the ninth BUM, and Feliks gets them going again (3) |
 | The clock stops (1) | It jumps to twelve (3) |
 | *Ja pierwszy!* (1) | *Ty pierwszy!* (2), then *Obaj jesteśmy pierwsi!* (3) |
 
@@ -83,11 +86,12 @@ Read about them: [Poznań Goats](https://en.wikipedia.org/wiki/Pozna%C5%84_Goats
 ## Things I decided that you may want to change
 
 1. **Maya isn't in it.** The guide had her as the one learning Polish, but pan Harris getting it wrong is funnier, and one fewer voice is easier to follow. She can come next time.
-2. **Bumping heads could be copied.** Zosia says early on that goats have horns and very hard heads, and we don't. The twins only squash together in a doorway.
+2. **Bumping heads could be copied.** Zosia says early on that goats have horns and very hard heads, and we don't. The twins only squash together in a doorway. The one person who gets butted is pan Harris, gently, from behind.
 3. **The next story** would be the *skrzaty*, the little house people. That only commits us to small footprints.
 
 ## Questions for the family
 
-1. Do Aleks and Feliks really squabble over who goes first? If it's something else (the front seat, pressing the lift button), I'll open with that.
+1. ~~Do they squabble over who goes first?~~ Dad: yes.
 2. What time does Saturday school finish? Twelve would be perfect, but it isn't essential.
-3. Mum: does *Ja pierwszy!* sound like what a Polish child would shout? Is *Obaj jesteśmy pierwsi!* natural?
+3. Will Alex enjoy the joke about being butted twice, or would he rather it was somebody else?
+4. Mum: does *Ja pierwszy!* sound like what a Polish child would shout? Is *Obaj jesteśmy pierwsi!* natural?
