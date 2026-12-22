@@ -186,7 +186,7 @@ From memory: check the original tale before using any of them. The simplest are 
 | **Syrenka**, the Warsaw mermaid | She sings; fishermen caught her and let her go | A song from the sink | *śpiewać, rzeka, ogon, sieć* | The English series is heading for a selkie, so not soon |
 | **Smok Wawelski** | Already lives at the school | A regular friend, not the star | | His own tale has been told in English |
 
-**Suggested first story: the two goats.** One joke that repeats, a noise to shout, no backstory, and a pair for the twins to recognise.
+**First story: the two goats** (chosen December 2026). One joke that repeats, a noise to shout, no backstory, and a pair for the twins to recognise. The outline is in `drafts/polish-1-goats-outline.md`.
 
 Later, when they're ready for more plot: Skarbnik, Leszy, Kwiat paproci (the fern flower), Pan Twardowski.
 
