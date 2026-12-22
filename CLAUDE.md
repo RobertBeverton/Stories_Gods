@@ -6,6 +6,8 @@ Stories for the twins Alex and Felix (5, Year 1). In stories 1 to 47 a god or le
 
 **Writing a new story:** use the `god-story-process` skill under `.claude/skills/`. It calls `story-consistency-check`, `listener-review` and `audio-narration-prep` at the right points.
 
+**Stories in Polish:** follow `docs/Polish_Guide.md`. It overrides the length, reading level, vocabulary and ending rules below, and a fluent adult checks every story before it is narrated. How they fit the app is in `docs/Polish_Site_Plan.md` (planned, not built).
+
 **Non-negotiables** (details in the Bible):
 - Alex and Felix get equal weight in every scene.
 - The cast is Alex, Felix, Willow, Maya, with Dot, Kenji, Ollie, Mister Harris and others as needed. Elfine and Marion appear (where they fit) in stories 2 to 29 only, and are retired from story 30 unless the user asks.
