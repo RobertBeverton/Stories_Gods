@@ -1,6 +1,6 @@
 # Outline: The Beast Who Came Late for Christmas
 
-Status: second version, after a persona review and an adversarial review. **Not agreed yet; no story text has been written.** A standalone special in the creatures world; it leaves the selkie thread alone.
+Status: agreed, and written as `stories/the-beast-who-came-late-for-christmas.md`. The story text is canon where the two differ. A standalone special in the creatures world; it leaves the selkie thread alone.
 
 ## The idea
 
