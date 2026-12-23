@@ -162,7 +162,7 @@ He went outside it, and shut it, and knocked. We shouted "Kto tam?", because by 
 
 You wouldn't think a sofa could dance. Kręcił się między stolikami, machał rogami i tupał tak mocno, że podskakiwały wszystkie kubki z ołówkami. A paszcza kłapała mu do rytmu.
 
-"Idzie Turoń, kłap, kłap, kłap!
+"Idzie Turoń, kłap, kłap, kłap!  
 Chcesz mieć szczęście? To je łap!"
 
 It means that the Turoń is coming, and if you want some luck, you'd better catch it. Ollie put his hands out, just in case.
@@ -195,10 +195,10 @@ There was nothing in it but dirt.
 
 At playtime the little ones were in the playground, going round in a ring. Zosia was teaching them.
 
-"Kółko graniaste,
-czworokanciaste,
-kółko nam się połamało,
-cztery grosze kosztowało,
+"Kółko graniaste,  
+czworokanciaste,  
+kółko nam się połamało,  
+cztery grosze kosztowało,  
 a my wszyscy BĘC!"
 
 And on *bęc*, everybody fell over.
@@ -969,9 +969,9 @@ Everybody turned round. Dot was standing on a chair, holding a lantern.
 
 And she sang it, all by herself, very loudly.
 
-"Fishes in the water,
-Fishes in the sea,
-We all jump up
+"Fishes in the water,  
+Fishes in the sea,  
+We all jump up  
 With a one, two, three!"
 
 "Then the Polish one needs one too," said Alex.
@@ -988,8 +988,8 @@ They made it there on the floor, with their heads together, Alex and Felix and Z
 
 "Wstają *duże*, wstają *małe*," said Zosia. "Bo musi się rymować."
 
-"Kółko znowu będzie całe,
-wstają duże, wstają małe,
+"Kółko znowu będzie całe,  
+wstają duże, wstają małe,  
 raz i dwa i trzy i HOP!"
 
 They sang it to him, the three of them. The Turoń's ears came up. His fur came up. One front leg came up.
@@ -1178,7 +1178,7 @@ We started with our classroom. The Turoń knocked, and the Horse knocked. *Kłap
 
 In they came, side by side. The Horse pranced and the Turoń danced, and everybody sang.
 
-"Idzie Turoń, kłap, kłap, kłap!
+"Idzie Turoń, kłap, kłap, kłap!  
 Chcesz mieć szczęście? To je łap!"
 
 Kręcili się coraz szybciej i szybciej. Turoń zakręcił się trzy razy na jednej nodze. Zachwiał się. Podniósł głowę.
