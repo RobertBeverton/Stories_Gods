@@ -579,6 +579,22 @@ A new series in the app (`series: "The Staff Room Creatures"`, `seriesOrder` fro
 - **Softened or invented:** in the old hunting tale the maiden is bait and the unicorn is killed; Maya will not read it and the Phoenix says nobody ever caught him. In Spenser and Grimm the horn in the tree is how he is beaten; here it is an accident and he frees himself. The chain is only in the picture. Ours: the horn clearing custard and gravy as well as pools, the screw and the roll, his liking to know where a lion is, the visit to Sir Lionel. Nothing is taken from any modern unicorn (no rainbow, sparkle, healing, riding or talking); Dot's pink wellies are there to be told so.
 - **Watch for next time:** the series now has three hooks running on the same wet child, and she has been met: the next story must be hers, or the thread will go stale. Sitting on your hands and not looking is used twice (the bench and the hook); do not use it a third time. Willow on Alex's lap is used twice here; rest it. Felix led and has the first-to-the-oak moment; Alex has the Willow insight, "sit on your hands", "it's a screw" and "nobody has ever gone first for him"; let Alex lead next. The first draft ran to 12,500 words against a 60-minute brief: a silent creature needs more narration, so plan fewer strands (aim the outline at 9,500 words and it will land near 10,500). Do not cut a scene with laughs in it to reach the minutes: the user would rather have the scene (the trap was cut and restored).
 
+## Standalone specials
+
+In the same school, but with no `series` or `seriesOrder`, so they sit outside the numbered order.
+
+### Special. The Beast Who Came Late for Christmas
+- **File:** `stories/the-beast-who-came-late-for-christmas.md`. Lore: `lore/turon.md`. Outline and what its reviews changed: `docs/drafts/turon-special-outline.md`.
+- **Creatures / traditions:** the Turoń (Polish; speaks only Polish) and the Hooden Horse of Kent (English; speaks only English). Marzanna and Baba Yaga cameo; Mister Susanoo and Mister Thor have a line each; Smok is asleep with a cold.
+- **When:** the last week of January, Monday to Friday, ending on Candlemas (2 February). It leaves the selkie thread alone.
+- **Length:** about 9,900 words in 19 parts, about 16% of it Polish by a rough count (the brief was "maybe 80/20").
+- **Shape:** the listener knows more than the characters. The twins interpret for two rude beasts and swap the insults for compliments; it is funny until it isn't.
+- **Summary:** the Turoń stops his dance halfway and his bell goes *klonk*: at his last house nobody did the next bit, and he has been half up ever since. The Horse mocks him, some children laugh, and Felix tells him it was a happy laugh. On Friday the nice words run out and he lies down. The twins say sorry, sit next to him, and tell the Horse to stop; the class stands behind the Turoń *murem*, like a wall. The Horse walks out into a storm, comes back to the door ("It's only me"), falls in and says sorry without an excuse. The twins see that *Kółko graniaste* and Ring a Ring o' Roses both stop at the fall, find the getting-up bit, and the whole school sings the Turoń up. He goes and stands beside the Horse.
+- **Affirmation:** "Dzisiaj ja pomagam tobie, jutro ty pomagasz mnie." Marzanna: "Nobody stands up all by themselves. They only forget who helped."
+- **Hook:** a warm grey stone on the step, scratched with a door, a question mark and three moons; something goes *bloop*. "Monday." Deliberately open.
+- **Invented:** the two beasts meeting, singing the Turoń up, the second verse of *Kółko graniaste*, the green shoots as luck. From the custom: the fall, pulling, blowing and a strong drink, the jaw and bell, the Horse's rider.
+- **Watch for next time:** the Polish is not translated afterwards, on purpose (the boys are bilingual). See how they take to it, and whether one voice carries both languages. Willow lies down in the middle twice; rest it.
+
 ## Order check
 
 *Status note: the order of stories 1 to 18 is as listed, and every hook now matches the next story's opening. Felicitas (4) and the Seven Lucky Gods (5) is still the one open pair; story 5's 'Felix, who is lucky' and the sticker lean on story 4's reveal, so 4 first is better supported.*

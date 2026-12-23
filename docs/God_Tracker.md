@@ -129,7 +129,11 @@ British and Polish creatures were the first picks in the earlier plan and are st
 | 2 | The Phoenix | Greek and Roman | Tired is allowed, and it is not the same as horrid ("Tired comes out sideways"); say it the right way round, and somebody will be there when you wake | A smell of cinnamon toast and a hundred silent birds facing the staff room window; she is on the staff room's pot palm | One sleep every 500 years, in a cinnamon nest on a palm, lit by the first morning light. The tireder she gets, the hotter she gets. It only works if she is really asleep: pretending doesn't count |
 | 3 | The Unicorn | British and medieval European | Leave room: you can't grab what you want most, you sit down, keep your hands to yourself and let it come ("That is all the magic there is"); second, "One each side" | Clean puddles in a muddy playground and marks "in two halves"; a white face at the front hall window looking at Sir Lionel; he never moves in | What his horn touches comes clean. Nobody can catch a unicorn: he comes to you |
 
+**Standalone special (no series number):** the Turoń (Polish) with the Hooden Horse (Kent), `stories/the-beast-who-came-late-for-christmas.md`. Feeling: everybody needs somebody to help them stand up, and to stand up for them. The selkie is still next in the series.
+
 ### Already used: avoid a near-repeat early on
+
+- **Standing up to somebody unkind, translating between two visitors, a whole school singing somebody up, a storm with the lights out:** the Turoń special.
 
 - **Wolves:** Fenris for the whole finale (41 to 47), and Odin's wolves (42). Hold the werewolf back for a while.
 - **A giant or magic bird:** the Simurgh (32), Hope the golden bird (16), Raven (22), Athena's owl (14), and the Phoenix (creatures 2), who is overtired, burns and hatches. The griffin, hippogriff and roc all sit close to these, so give each a different job and feeling.
