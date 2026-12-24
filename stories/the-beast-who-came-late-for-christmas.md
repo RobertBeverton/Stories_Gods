@@ -8,6 +8,48 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Zosia", "Dot", "Kenji", "Ollie"
 icon: slavic
 publishDate: 2026-12-23
 draft: false
+audioDuration: 3658
+parts:
+  - title: "Part One. Puk, Puk"
+    start: 0
+  - title: "Part Two. Merry Christmas, Everybody"
+    start: 145.8
+  - title: "Part Three. The Bit He Left Out"
+    start: 375.77
+  - title: "Part Four. Clack"
+    start: 531.36
+  - title: "Part Five. What He Said Was"
+    start: 707.8
+  - title: "Part Six. Very Good Friends"
+    start: 903.16
+  - title: "Part Seven. That's Not What He Said"
+    start: 1104.88
+  - title: "Part Eight. The Lady Who Comes Back"
+    start: 1245.99
+  - title: "Part Nine. No More Nice Words"
+    start: 1463.35
+  - title: "Part Ten. Next to Him"
+    start: 1621.03
+  - title: "Part Eleven. Two Sorries"
+    start: 1753.59
+  - title: "Part Twelve. Like a Wall"
+    start: 1881.06
+  - title: "Part Thirteen. The Middle of Winter"
+    start: 2104.34
+  - title: "Part Fourteen. Kto Tam?"
+    start: 2271.78
+  - title: "Part Fifteen. The Next Bit"
+    start: 2462.47
+  - title: "Part Sixteen. Exactly What He Said"
+    start: 2817.67
+  - title: "Part Seventeen. Not an Excuse"
+    start: 2951.35
+  - title: "Part Eighteen. Every Door"
+    start: 3140.03
+  - title: "Part Nineteen. Today Me, Tomorrow You"
+    start: 3388.99
+audioUrl: https://audio.kinly.download/legend-lane/the-beast-who-came-late-for-christmas.mp3?v=9c0b2d37
+audioBytes: 58522687
 ---
 
 ## Part One. Puk, Puk
