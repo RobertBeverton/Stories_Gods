@@ -10,6 +10,52 @@ characters: ["Alex", "Felix", "Willow", "Maya", "Dot", "Zosia", "Otis", "Kenji",
 icon: norse
 publishDate: 2026-12-28
 draft: false
+audioDuration: 4228
+parts:
+  - title: "Part One. The Square Snow"
+    start: 0
+  - title: "Part Two. Two Lefts"
+    start: 183.44
+  - title: "Part Three. Felix Says It"
+    start: 444.56
+  - title: "Part Four. The Shadow in the Hall"
+    start: 647.31
+  - title: "Part Five. You Took It"
+    start: 789.95
+  - title: "Part Six. The Bottom of the Bag"
+    start: 972.75
+  - title: "Part Seven. Somebody from the Snow"
+    start: 1195.55
+  - title: "Part Eight. What a Nisse Is For"
+    start: 1496.06
+  - title: "Part Nine. We're Moving Today"
+    start: 1794.1
+  - title: "Part Ten. The Rabbit"
+    start: 2013.54
+  - title: "Part Eleven. As Loud as the Old Thing"
+    start: 2242.98
+  - title: "Part Twelve. Porridge on a Thursday"
+    start: 2433.34
+  - title: "Part Thirteen. A Full Bowl"
+    start: 2585.5
+  - title: "Part Fourteen. Everything Back"
+    start: 2712.14
+  - title: "Part Fifteen. Two Shovels"
+    start: 2877.74
+  - title: "Part Sixteen. Where the Best Bit Goes"
+    start: 3061.74
+  - title: "Part Seventeen. It Is Thought"
+    start: 3253.3
+  - title: "Part Eighteen. Three O'Clock"
+    start: 3404.66
+  - title: "Part Nineteen. As Loud as He Shouted"
+    start: 3661.17
+  - title: "Part Twenty. To the Bottom"
+    start: 3895.01
+  - title: "Part Twenty-One. The Bottom of the Box"
+    start: 4050.29
+audioUrl: https://audio.kinly.download/legend-lane/the-nisse-who-wasnt-a-yeti.mp3?v=0cc50189
+audioBytes: 67653003
 ---
 
 ## Part One. The Square Snow
